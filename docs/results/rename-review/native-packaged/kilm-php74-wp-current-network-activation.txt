@@ -1,0 +1,2 @@
+Plugin 'kreativ-link-audit-suggestions' network activated.
+Success: Network activated 1 of 1 plugins.

@@ -1,0 +1,1 @@
+PASS Actual 1.0.1-to-1.0.2 switch preserves content, settings and history on PHP 7.4 / WordPress 6.2 / MySQL 8.4

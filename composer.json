@@ -1,0 +1,16 @@
+{
+  "name": "kreativ/internal-link-manager",
+  "description": "Local internal-content link analysis for WordPress.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require-dev": {
+    "wp-coding-standards/wpcs": "^3.3",
+    "phpcompatibility/phpcompatibility-wp": "^2.1"
+  },
+  "config": { "allow-plugins": { "dealerdirect/phpcodesniffer-composer-installer": true } },
+  "scripts": {
+    "lint": "phpcs",
+    "format": "phpcbf",
+    "compatibility": "phpcs --standard=PHPCompatibilityWP --runtime-set testVersion 7.4- --extensions=php includes kreativ-link-audit-suggestions.php uninstall.php"
+  }
+}

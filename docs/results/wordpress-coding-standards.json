@@ -1,0 +1,84 @@
+{
+  "totals": {
+    "errors": 0,
+    "warnings": 0,
+    "fixable": 0
+  },
+  "files": {
+    "kreativ-internal-link-manager.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-lock.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-content-parser.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-scanner.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-activator.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-records.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-settings.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-suggestion-engine.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-export.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-link-index.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "uninstall.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-plugin.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-content-editor.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-url-resolver.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    },
+    "includes/class-admin.php": {
+      "errors": 0,
+      "warnings": 0,
+      "messages": []
+    }
+  }
+}

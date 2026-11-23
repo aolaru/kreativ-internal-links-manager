@@ -1,0 +1,318 @@
+[
+  {
+    "page": "dashboard",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "orphaned",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "weak",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "explorer",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "suggestions",
+    "width": 1280,
+    "violations": [
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "description": "Ensure touch targets have sufficient size and space",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(6) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(7) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(8) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(9) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(10) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(11) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(12) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(13) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(14) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(15) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(16) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(17) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(18) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(19) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(20) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "page": "history",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "settings",
+    "width": 1280,
+    "violations": []
+  },
+  {
+    "page": "dashboard",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "page": "orphaned",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "page": "weak",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "page": "explorer",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "page": "suggestions",
+    "width": 390,
+    "violations": [
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "description": "Ensure touch targets have sufficient size and space",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(6) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(7) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(8) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(9) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(10) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(11) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(12) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (51px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(13) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(14) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(15) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(16) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(17) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (52.8px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(18) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(19) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          },
+          {
+            "target": [
+              "tr:nth-child(20) > td:nth-child(1) > a:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Target has insufficient size (53.1px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 23px instead of at least 24px."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "page": "history",
+    "width": 390,
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+        "nodes": [
+          {
+            "target": [
+              ".kilm-table"
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "page": "settings",
+    "width": 390,
+    "violations": []
+  }
+]

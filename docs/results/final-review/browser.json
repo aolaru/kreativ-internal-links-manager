@@ -1,0 +1,1025 @@
+{
+  "axeVersion": "4.14.0",
+  "audits": [
+    {
+      "label": "dashboard at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "orphaned at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "weak at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "explorer at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              "tr:nth-child(6) > td:nth-child(2)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "suggestions at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "tr:nth-child(1) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(2) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(3) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(4) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(5) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(6) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(7) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(8) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(9) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(10) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(11) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(12) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(13) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(14) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(15) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(16) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(17) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(18) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(19) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(20) > th[scope=\"row\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "history at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "th[scope=\"row\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "settings at 1280px",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "label[for=\"kreativ-ilm-excluded_urls\"]"
+            ],
+            [
+              "#kreativ-ilm-schedule"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "dashboard at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "orphaned at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "weak at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "explorer at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "suggestions at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "tr:nth-child(1) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(2) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(3) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(4) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(5) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(6) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(7) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(8) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(9) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(10) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(11) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(12) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(13) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(14) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(15) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(16) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(17) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(18) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(19) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(20) > th[scope=\"row\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".page-numbers:nth-child(6)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "history at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "th[scope=\"row\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "settings at 390px",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "label[for=\"kreativ-ilm-excluded_ids\"]"
+            ],
+            [
+              "label[for=\"kreativ-ilm-excluded_urls\"]"
+            ],
+            [
+              "label[for=\"kreativ-ilm-schedule\"]"
+            ],
+            [
+              "#kreativ-ilm-schedule"
+            ],
+            [
+              "tr:nth-child(11) > th"
+            ],
+            [
+              "td > label"
+            ],
+            [
+              ".wrap > h2"
+            ],
+            [
+              ".wrap > p:nth-child(7)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "dashboard at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "orphaned at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "weak at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              "p:nth-child(6) > .button"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "explorer at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "suggestions at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "tr:nth-child(1) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(2) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(3) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(4) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(5) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(6) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(7) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(8) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(9) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(10) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(11) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(12) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(13) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(14) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(15) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(16) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(17) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(18) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(19) > th[scope=\"row\"]"
+            ],
+            [
+              "tr:nth-child(20) > th[scope=\"row\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".page-numbers:nth-child(6)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "history at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "th[scope=\"row\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "settings at 320px",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "label[for=\"kreativ-ilm-excluded_ids\"]"
+            ],
+            [
+              "label[for=\"kreativ-ilm-excluded_urls\"]"
+            ],
+            [
+              "label[for=\"kreativ-ilm-schedule\"]"
+            ],
+            [
+              "#kreativ-ilm-schedule"
+            ],
+            [
+              "tr:nth-child(11) > th"
+            ],
+            [
+              "td > label"
+            ],
+            [
+              ".wrap > h2"
+            ],
+            [
+              ".wrap > p:nth-child(7)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "empty report",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".page-numbers:nth-child(4)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "untitled post details",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "th-has-data-cells",
+          "nodes": [
+            [
+              "table"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "incoming link details",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "outgoing link details",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "second report page",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "select[name=\"post_type\"]"
+            ],
+            [
+              "select[name=\"sort\"]"
+            ],
+            [
+              "select[name=\"order\"]"
+            ],
+            [
+              ".displaying-num"
+            ],
+            [
+              ".prev"
+            ],
+            [
+              ".page-numbers:nth-child(3)"
+            ],
+            [
+              ".current.page-numbers[aria-current=\"page\"]"
+            ],
+            [
+              ".page-numbers:nth-child(5)"
+            ],
+            [
+              ".next"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "preview dialog desktop",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "pre:nth-child(4)"
+            ],
+            [
+              "pre:nth-child(6)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "preview dialog narrow screen",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#kilm-preview-title"
+            ],
+            [
+              "#kilm-preview-route"
+            ],
+            [
+              "pre:nth-child(6)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "successful undo feedback",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "checks": [
+    "No automated WCAG A/AA findings: dashboard at 1280px",
+    "Page reflows without body overflow: dashboard 1280px",
+    "Stored title markup remains inert: dashboard 1280px",
+    "No automated WCAG A/AA findings: orphaned at 1280px",
+    "Page reflows without body overflow: orphaned 1280px",
+    "Stored title markup remains inert: orphaned 1280px",
+    "No automated WCAG A/AA findings: weak at 1280px",
+    "Page reflows without body overflow: weak 1280px",
+    "Stored title markup remains inert: weak 1280px",
+    "No automated WCAG A/AA findings: explorer at 1280px",
+    "Page reflows without body overflow: explorer 1280px",
+    "Stored title markup remains inert: explorer 1280px",
+    "No automated WCAG A/AA findings: suggestions at 1280px",
+    "Page reflows without body overflow: suggestions 1280px",
+    "Stored title markup remains inert: suggestions 1280px",
+    "No automated WCAG A/AA findings: history at 1280px",
+    "Page reflows without body overflow: history 1280px",
+    "Stored title markup remains inert: history 1280px",
+    "No automated WCAG A/AA findings: settings at 1280px",
+    "Page reflows without body overflow: settings 1280px",
+    "Stored title markup remains inert: settings 1280px",
+    "No automated WCAG A/AA findings: dashboard at 390px",
+    "Page reflows without body overflow: dashboard 390px",
+    "Stored title markup remains inert: dashboard 390px",
+    "No automated WCAG A/AA findings: orphaned at 390px",
+    "Page reflows without body overflow: orphaned 390px",
+    "Stored title markup remains inert: orphaned 390px",
+    "No automated WCAG A/AA findings: weak at 390px",
+    "Page reflows without body overflow: weak 390px",
+    "Stored title markup remains inert: weak 390px",
+    "No automated WCAG A/AA findings: explorer at 390px",
+    "Page reflows without body overflow: explorer 390px",
+    "Stored title markup remains inert: explorer 390px",
+    "No automated WCAG A/AA findings: suggestions at 390px",
+    "Page reflows without body overflow: suggestions 390px",
+    "Stored title markup remains inert: suggestions 390px",
+    "No automated WCAG A/AA findings: history at 390px",
+    "Page reflows without body overflow: history 390px",
+    "Stored title markup remains inert: history 390px",
+    "No automated WCAG A/AA findings: settings at 390px",
+    "Page reflows without body overflow: settings 390px",
+    "Stored title markup remains inert: settings 390px",
+    "No automated WCAG A/AA findings: dashboard at 320px",
+    "Page reflows without body overflow: dashboard 320px",
+    "Stored title markup remains inert: dashboard 320px",
+    "No automated WCAG A/AA findings: orphaned at 320px",
+    "Page reflows without body overflow: orphaned 320px",
+    "Stored title markup remains inert: orphaned 320px",
+    "No automated WCAG A/AA findings: weak at 320px",
+    "Page reflows without body overflow: weak 320px",
+    "Stored title markup remains inert: weak 320px",
+    "No automated WCAG A/AA findings: explorer at 320px",
+    "Page reflows without body overflow: explorer 320px",
+    "Stored title markup remains inert: explorer 320px",
+    "No automated WCAG A/AA findings: suggestions at 320px",
+    "Page reflows without body overflow: suggestions 320px",
+    "Stored title markup remains inert: suggestions 320px",
+    "No automated WCAG A/AA findings: history at 320px",
+    "Page reflows without body overflow: history 320px",
+    "Stored title markup remains inert: history 320px",
+    "No automated WCAG A/AA findings: settings at 320px",
+    "Page reflows without body overflow: settings 320px",
+    "Stored title markup remains inert: settings 320px",
+    "Reflected report search markup remains inert",
+    "No automated WCAG A/AA findings: empty report",
+    "Untitled post details have a meaningful heading",
+    "No automated WCAG A/AA findings: untitled post details",
+    "No automated WCAG A/AA findings: incoming link details",
+    "No automated WCAG A/AA findings: outgoing link details",
+    "Keyboard reaches the horizontal report scroller",
+    "Arrow keys scroll the report on narrow screens",
+    "Pagination exposes the current report page",
+    "No automated WCAG A/AA findings: second report page",
+    "Preview opens with focus on Close",
+    "Opening a preview does not request a content write",
+    "No automated WCAG A/AA findings: preview dialog desktop",
+    "Tab stays inside the modal",
+    "Shift+Tab stays inside the modal",
+    "Escape closes the preview and restores its trigger focus",
+    "Failed previews announce a focused, escaped error",
+    "Preview dialog fits a 320px viewport",
+    "No automated WCAG A/AA findings: preview dialog narrow screen",
+    "Successful insertion keeps feedback and an explicit refresh action",
+    "Insertion feedback receives useful focus after the dialog closes",
+    "Keyboard-confirmed undo keeps focus on its result",
+    "No automated WCAG A/AA findings: successful undo feedback",
+    "Starting a scan moves focus to its visible Pause control",
+    "Pausing a scan moves focus to Resume",
+    "Scan state is sent to the WordPress screen-reader live region",
+    "Cancelling a scan restores a visible start control",
+    "Background completion preserves the user’s input focus",
+    "No uncaught browser JavaScript errors"
+  ],
+  "pageErrors": [],
+  "failures": []
+}

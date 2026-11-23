@@ -1,0 +1,40 @@
+PASS Named reference cannot be split
+PASS Semicolonless reference cannot be split
+PASS Hexadecimal reference cannot be split
+PASS Numeric reference cannot be split
+PASS Phrase crossing a reference requires manual review
+PASS Overlapping duplicate phrases are ambiguous
+PASS Overlapping duplicate anchors are refused
+PASS Ordinary ampersands do not block nearby text
+PASS Eligible phrase remains usable outside a reference
+PASS Unicode phrase offsets remain valid
+PASS Invalid UTF-8 fails closed without a text patch
+PASS CSV formula prefix is neutralized: 3d53554d
+PASS CSV formula prefix is neutralized: 2b53554d
+PASS CSV formula prefix is neutralized: 2d53554d
+PASS CSV formula prefix is neutralized: 4053554d
+PASS CSV formula prefix is neutralized: 093d5355
+PASS CSV formula prefix is neutralized: 0d3d5355
+PASS CSV formula prefix is neutralized: 0a3d5355
+PASS CSV formula prefix is neutralized: efbbbf3d
+PASS CSV formula prefix is neutralized: 20203d53
+PASS CSV formula prefix is neutralized: 3d53554d
+PASS Authorized preview is available
+PASS Preview snippets preserve complete UTF-8 characters at both edges
+PASS Another administrator cannot use a user-bound preview
+PASS Builder metadata changed after preview prevents insertion
+PASS Unpublished destination invalidates insertion
+PASS Unpublished destinations are absent from suggestion reports
+PASS Fixture role distinguishes site management from post editing
+PASS Site-management capability alone cannot preview an edit
+PASS Authorized source editing still succeeds
+PASS Site-management capability alone cannot undo content
+PASS History renders permission-aware actions without errors
+PASS Authorized undo preserves the exact source content
+PASS Live report checks hide unpublished sources and stale suggestions
+PASS Failed schema creation is not marked as installed
+PASS Failed schema setup does not expose database errors on the front end
+PASS Schema setup recovers after the database failure is resolved
+RESULT 37 review security checks passed
+Deprecated: ltrim(): Passing null to parameter #1 ($string) of type string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/formatting.php on line 4558
+Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/kses.php on line 2040

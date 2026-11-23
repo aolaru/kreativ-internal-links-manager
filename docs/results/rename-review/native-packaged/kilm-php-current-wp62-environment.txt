@@ -1,0 +1,1 @@
+{"php":"8.5.3","wordpress":"6.2","database":"8.4.13","database_user":"kilm_fixture@localhost"}Deprecated: wp_getimagesize(): Implicitly marking parameter $image_info as nullable is deprecated, the explicit nullable type must be used instead in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp62/wp-includes/media.php on line 5298

@@ -1,0 +1,12 @@
+PASS SIGKILL during insert rolls back content and operation history
+PASS Killed insert owner retains its expiring lease
+PASS Insert recovers after expired-owner takeover
+PASS Recovered insertion writes exactly one marked link
+PASS SIGKILL during undo rolls back content and operation history
+PASS Killed undo owner retains its expiring lease
+PASS Undo recovers after expired-owner takeover
+PASS Recovered undo preserves the original article
+PASS SIGKILL before the scan checkpoint retains the last durable cursor
+PASS Interrupted scan resumes through completion after lease recovery
+PASS Repeated interrupted work keeps graph counts consistent
+RESULT 11 native crash-recovery checks passed

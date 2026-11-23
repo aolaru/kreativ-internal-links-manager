@@ -1,0 +1,29 @@
+{
+  "version": "1.0.1",
+  "sha256": "646da5a635c78c2494a579357802e24d1505ec00e2888cf546fc86b7456e2b5a",
+  "bytes": 58898,
+  "source_bytes_match": true,
+  "entries": [
+    "kreativ-internal-link-manager/LICENSE",
+    "kreativ-internal-link-manager/admin/css/admin.css",
+    "kreativ-internal-link-manager/admin/js/admin.js",
+    "kreativ-internal-link-manager/includes/class-activator.php",
+    "kreativ-internal-link-manager/includes/class-admin.php",
+    "kreativ-internal-link-manager/includes/class-content-editor.php",
+    "kreativ-internal-link-manager/includes/class-content-parser.php",
+    "kreativ-internal-link-manager/includes/class-export.php",
+    "kreativ-internal-link-manager/includes/class-link-index.php",
+    "kreativ-internal-link-manager/includes/class-lock.php",
+    "kreativ-internal-link-manager/includes/class-plugin.php",
+    "kreativ-internal-link-manager/includes/class-records.php",
+    "kreativ-internal-link-manager/includes/class-scanner.php",
+    "kreativ-internal-link-manager/includes/class-settings.php",
+    "kreativ-internal-link-manager/includes/class-suggestion-engine.php",
+    "kreativ-internal-link-manager/includes/class-url-resolver.php",
+    "kreativ-internal-link-manager/kreativ-internal-link-manager.php",
+    "kreativ-internal-link-manager/languages/kreativ-internal-link-manager.pot",
+    "kreativ-internal-link-manager/readme.txt",
+    "kreativ-internal-link-manager/uninstall.php"
+  ],
+  "development_files_excluded": true
+}

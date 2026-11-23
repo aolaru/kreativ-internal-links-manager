@@ -1,0 +1,18 @@
+{
+  "wordpress": "7.1.4",
+  "php": "7.4.33",
+  "database": "8.4.13",
+  "created_fixtures": 10000,
+  "analyzed_posts": 10000,
+  "scan_seconds": 179.523,
+  "batches": 804,
+  "max_batch_seconds": 60.324,
+  "phase_seconds": {
+    "index": 23.642853021621704,
+    "cleanup": 0.0006639957427978516,
+    "suggest": 155.57049798965454
+  },
+  "peak_process_memory_mb": 52.5,
+  "orphan_report_seconds": 0.064,
+  "orphans": 1000
+}

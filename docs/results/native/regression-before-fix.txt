@@ -1,0 +1,11 @@
+Native server: {"version":"8.4.13","sql_mode":"NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"}
+PASS Strict SQL modes support indexing, candidate scoring, and previews
+PASS Nontransactional storage refuses editing: history
+PASS Nontransactional storage refuses editing: posts
+PASS Insertion fails closed and rolls back on history-update failure
+RESULT 4 native database checks passed; 5 failed
+Warning: FAIL Insertion fails closed and rolls back on begin failure
+Warning: FAIL Insertion fails closed and rolls back on row-lock failure
+Warning: FAIL Insertion fails closed and rolls back on commit failure
+Warning: FAIL Graph replacement preserves the old index on START TRANSACTION failure
+Warning: FAIL Graph replacement preserves the old index on COMMIT failure

@@ -1,0 +1,15 @@
+No syntax errors detected in includes/class-records.php
+No syntax errors detected in includes/class-link-index.php
+No syntax errors detected in includes/class-admin.php
+No syntax errors detected in includes/class-lock.php
+No syntax errors detected in includes/class-activator.php
+No syntax errors detected in includes/class-export.php
+No syntax errors detected in includes/class-plugin.php
+No syntax errors detected in includes/class-scanner.php
+No syntax errors detected in includes/class-suggestion-engine.php
+No syntax errors detected in includes/class-content-editor.php
+No syntax errors detected in includes/class-url-resolver.php
+No syntax errors detected in includes/class-content-parser.php
+No syntax errors detected in includes/class-settings.php
+No syntax errors detected in kreativ-internal-link-manager.php
+No syntax errors detected in uninstall.php

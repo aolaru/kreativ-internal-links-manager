@@ -1,0 +1,39 @@
+Created 10000 fixtures in 130.17s
+index: 1000/10000; 2.5s elapsed
+index: 2000/10000; 4.8s elapsed
+index: 3000/10000; 7.1s elapsed
+index: 4000/10000; 9.9s elapsed
+index: 5000/10000; 12.1s elapsed
+index: 6000/10000; 14.4s elapsed
+index: 7000/10000; 16.6s elapsed
+index: 8000/10000; 18.9s elapsed
+index: 9000/10000; 21.2s elapsed
+index: 10000/10000; 23.8s elapsed
+suggest: 950/10000; 33.5s elapsed
+suggest: 1950/10000; 45.1s elapsed
+suggest: 2950/10000; 54.5s elapsed
+suggest: 3950/10000; 64.8s elapsed
+suggest: 4950/10000; 73.9s elapsed
+suggest: 5950/10000; 83.7s elapsed
+suggest: 6950/10000; 92.9s elapsed
+suggest: 7933/10000; 161.6s elapsed
+suggest: 8933/10000; 170.2s elapsed
+suggest: 9933/10000; 178.9s elapsed
+{
+    "wordpress": "7.1.4",
+    "php": "7.4.33",
+    "database": "8.4.13",
+    "created_fixtures": 10000,
+    "analyzed_posts": 10000,
+    "scan_seconds": 179.523,
+    "batches": 804,
+    "max_batch_seconds": 60.324,
+    "phase_seconds": {
+        "index": 23.642853021621704,
+        "cleanup": 0.0006639957427978516,
+        "suggest": 155.57049798965454
+    },
+    "peak_process_memory_mb": 52.5,
+    "orphan_report_seconds": 0.064,
+    "orphans": 1000
+}

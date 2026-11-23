@@ -1,0 +1,9 @@
+/vendor/
+/node_modules/
+/dist/*.zip
+/dist/*.sha256
+/.phpunit.cache/
+/coverage/
+/.playwright-mcp/
+/.DS_Store
+*.log

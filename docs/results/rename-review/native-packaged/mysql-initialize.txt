@@ -1,0 +1,9 @@
+2026-11-11T21:44:11.053679Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-11-11T21:44:11.065598Z 0 [System] [MY-013169] [Server] /opt/homebrew/opt/mysql@8.4/bin/mysqld (mysqld 8.4.13) initializing of server in progress as process 30319
+2026-11-11T21:44:11.065618Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.0'
+2026-11-11T21:44:11.075437Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /tmp/kilm-native-huxuoft5/mysql-data/ is case insensitive
+2026-11-11T21:44:11.083759Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-11T21:44:11.587186Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-11T21:44:14.282658Z 5 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-11-11T21:44:16.385858Z 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.4.13).
+2026-11-11T21:44:17.661184Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.

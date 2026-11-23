@@ -1,0 +1,11 @@
+PASS Concurrent start pair 1: ["started", "rejected"]
+PASS Concurrent start pair 2: ["rejected", "started"]
+PASS Concurrent start pair 3: ["rejected", "started"]
+PASS Concurrent start pair 4: ["started", "rejected"]
+PASS Concurrent start pair 5: ["started", "rejected"]
+PASS Concurrent start pair 6: ["started", "rejected"]
+PASS Concurrent start pair 7: ["started", "rejected"]
+PASS Concurrent start pair 8: ["rejected", "started"]
+PASS Concurrent start pair 9: ["started", "rejected"]
+PASS Concurrent start pair 10: ["rejected", "started"]
+RESULT 10 independent two-process races passed

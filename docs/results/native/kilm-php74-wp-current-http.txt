@@ -1,0 +1,19 @@
+PASS Anonymous AJAX denied
+PASS Anonymous export unavailable
+PASS Authenticated dashboard renders
+PASS Administrator action without nonce denied
+PASS Nonce-authorized scan status works
+PASS Report HTTP render: orphaned
+PASS Authorized UTF-8 CSV: orphaned
+PASS Report HTTP render: weak
+PASS Authorized UTF-8 CSV: weak
+PASS Report HTTP render: explorer
+PASS Authorized UTF-8 CSV: explorer
+PASS Report HTTP render: suggestions
+PASS Authorized UTF-8 CSV: suggestions
+PASS Report HTTP render: history
+PASS Authorized UTF-8 CSV: history
+PASS Report HTTP render: settings
+PASS Subscriber denied even with an administrator nonce
+PASS Subscriber export denied
+RESULT 18 HTTP checks passed

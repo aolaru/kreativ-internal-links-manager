@@ -1,0 +1,16 @@
+Native server: {"version":"8.4.13","sql_mode":"NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"}
+PASS Strict SQL modes support indexing, candidate scoring, and previews
+PASS Nontransactional storage refuses editing: history
+PASS Nontransactional storage refuses editing: posts
+PASS Insertion fails closed and rolls back on begin failure
+PASS Insertion fails closed and rolls back on row-lock failure
+PASS Insertion fails closed and rolls back on history-update failure
+PASS Insertion fails closed and rolls back on commit failure
+PASS Undo fails closed and preserves the link on begin failure
+PASS Undo fails closed and preserves the link on row-lock failure
+PASS Undo fails closed and preserves the link on history-update failure
+PASS Undo fails closed and preserves the link on commit failure
+PASS Graph replacement preserves the old index on START TRANSACTION failure
+PASS Graph replacement preserves the old index on COMMIT failure
+RESULT 13 native database checks passed; 0 failed
+Deprecated: wp_getimagesize(): Implicitly marking parameter $image_info as nullable is deprecated, the explicit nullable type must be used instead in /private/tmp/kilm-native-y1rrql2x/kilm-php-current-wp62/wp-includes/media.php on line 5298

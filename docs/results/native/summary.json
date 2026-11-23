@@ -1,0 +1,33 @@
+{
+  "fixture_root": "/tmp/kilm-native-zvxlhqnu",
+  "database": "8.4.13",
+  "matrix": [
+    {
+      "name": "kilm-php74-wp62",
+      "php": "7.4.33",
+      "wordpress": "6.2",
+      "database": "8.4.13"
+    },
+    {
+      "name": "kilm-php74-wp-current",
+      "php": "7.4.33",
+      "wordpress": "7.1.4",
+      "database": "8.4.13"
+    },
+    {
+      "name": "kilm-php-current-wp62",
+      "php": "8.5.3",
+      "wordpress": "6.2",
+      "database": "8.4.13"
+    },
+    {
+      "name": "kilm-php-current-wp-current",
+      "php": "8.5.3",
+      "wordpress": "7.1.4",
+      "database": "8.4.13"
+    }
+  ],
+  "failures": [],
+  "fixtures_retained": false,
+  "owned_mysql_and_http_services_stopped": true
+}

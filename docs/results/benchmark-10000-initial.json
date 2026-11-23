@@ -1,0 +1,18 @@
+{
+  "wordpress": "7.1.4",
+  "php": "8.5.3",
+  "database": "8.0.38-mysql-on-sqlite-3.1.2",
+  "created_fixtures": 10000,
+  "analyzed_posts": 10000,
+  "scan_seconds": 308.878,
+  "batches": 803,
+  "max_batch_seconds": 1.256,
+  "phase_seconds": {
+    "index": 83.1825737953186,
+    "cleanup": 0.10240602493286133,
+    "suggest": 224.88231420516968
+  },
+  "peak_process_memory_mb": 61.31,
+  "orphan_report_seconds": 0.154,
+  "orphans": 1000
+}

@@ -1,0 +1,9 @@
+PASS Secondary site lazily provisions separate tables
+PASS Secondary site does not inherit main-site settings
+PASS Secondary site can scan independently
+PASS Switching back preserves main-site settings and graph
+PASS Network uninstall respects main-site retention
+PASS Network uninstall removes opted-in site data but preserves its content
+PASS Network cleanup restores the calling site context
+RESULT 7 multisite checks passed
+Deprecated: wp_getimagesize(): Implicitly marking parameter $image_info as nullable is deprecated, the explicit nullable type must be used instead in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp62/wp-includes/media.php on line 5298

@@ -1,0 +1,728 @@
+[
+  {
+    "page": "suggestions",
+    "samples": [
+      {
+        "text": "Search titles",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Modern Sans Serif Fonts→ Sans Serif Font",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "sans serif fontsModern sans serif fonts ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "88.47/100Matching title keywords (26.3/3",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Preview insertion",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Sans Serif Fonts for Design→ Modern Sans",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "modern sans serif fontsExplore modern sa",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "88.47/100Matching title keywords (26.3/3",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Preview insertion",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 0→ Fixture 1",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 1No unique matching plain-text p",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "85/100Matching title keywords (35/35); S",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Manual review required. Edit the source ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 0→ Fixture 2",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 2No unique matching plain-text p",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "85/100Matching title keywords (35/35); S",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Manual review required. Edit the source ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 0→ Fixture 3",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 3No unique matching plain-text p",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "85/100Matching title keywords (35/35); S",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Manual review required. Edit the source ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 0→ Fixture 4",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 4No unique matching plain-text p",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "85/100Matching title keywords (35/35); S",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Manual review required. Edit the source ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 0→ Fixture 5",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 5No unique matching plain-text p",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "85/100Matching title keywords (35/35); S",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Manual review required. Edit the source ",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Fixture 1→ Fixture 0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "settings",
+    "samples": [
+      {
+        "text": "Enabled public post types",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Enabled public post types Posts  Pages",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Posts",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Pages",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Posts per batch (1–100)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Posts per batch (1–100)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Weak-link incoming threshold",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Weak-link incoming threshold",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excessive outgoing link threshold",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excessive outgoing link threshold",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Maximum suggestions per post (1–20)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Maximum suggestions per post (1–20)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Minimum relevance score (1–100)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Minimum relevance score (1–100)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded category IDs (comma separated)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded category IDs (comma separated)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded post IDs (comma separated)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded post IDs (comma separated)",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded URL fragments (one per line, li",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Excluded URL fragments (one per line, li",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Scheduled full scan",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Scheduled full scan",
+        "color": "rgb(29, 35, 39)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "explorer",
+    "samples": [
+      {
+        "text": "Search titles",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Post typeAll enabled typesPostPage",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "All enabled typesPostPage",
+        "color": "rgb(30, 30, 30)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Published from",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Published through",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Sort byIncoming linksOutgoing linksTitle",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Incoming linksOutgoing linksTitlePublica",
+        "color": "rgb(30, 30, 30)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "OrderAscendingDescending",
+        "color": "rgb(60, 67, 74)",
+        "backgrounds": [
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "AscendingDescending",
+        "color": "rgb(30, 30, 30)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Modern Sans Serif FontspostEdit Post | V",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "2026-10-30 11:26:162026-10-30 11:26:17",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0 / 0 / 0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Orphaned",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "1 — View Suggestions",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Sans Serif Fonts for DesignpostEdit Post",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "2026-10-30 11:26:162026-10-30 11:26:17",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0 / 0 / 0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Orphaned",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "1 — View Suggestions",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Isolated Gardening AdvicepostEdit Post |",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "2026-10-30 11:26:162026-10-30 11:26:16",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0 / 0 / 0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Orphaned",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0 — View Suggestions",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(246, 247, 247)",
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "Link SamplespostEdit Post | View Post",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "2026-10-30 11:26:162026-10-30 11:26:16",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      },
+      {
+        "text": "0",
+        "color": "rgb(80, 87, 94)",
+        "backgrounds": [
+          "rgb(255, 255, 255)",
+          "rgb(240, 240, 240)"
+        ]
+      }
+    ]
+  }
+]

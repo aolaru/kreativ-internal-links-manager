@@ -1,0 +1,91 @@
+PASS Idempotent schema installation
+PASS Empty installation scan
+PASS Canonical URL
+PASS HTTPS and trailing slash variations
+PASS Root-relative URL (including configured subdirectory)
+PASS Document-relative URL
+PASS Similar external host rejected
+PASS Userinfo rejected
+PASS Non-HTTP schemes rejected
+PASS Encoded separators not merged
+PASS Draft targets not indexed
+PASS Plain query permalink resolves at the site root
+PASS Query-relative permalink resolves
+PASS Protocol-relative permalink resolves
+PASS Fragment-only anchors count as self-links
+PASS Repeated path separators are not merged
+PASS Different services on the same hostname are excluded
+PASS Scanner resumes after raw-text elements
+PASS Scanner resumes after nested preformatted elements
+PASS Start scan
+PASS Duplicate concurrent scan rejected
+PASS Bounded batch size
+PASS Pause preserves checkpoint
+PASS Interrupted scan resumes to completion
+PASS Ten published posts analyzed
+PASS Multiple incoming links counted individually
+PASS Outgoing, unique destinations, and self-links separated
+PASS Orphan detected; preformatted examples excluded
+PASS Search report
+PASS Report pagination
+PASS Category filter
+PASS Human-readable category filters and unknown-term empty states
+PASS Relevant explainable contextual suggestion
+PASS No self-suggestions
+PASS Existing destination not suggested
+PASS Gutenberg byte location preserved
+PASS Classic editor paragraph
+PASS Nested formatting retained
+PASS Phrase spanning markup refused
+PASS Existing hyperlinks protected
+PASS HTML attributes protected
+PASS HTML comments protected
+PASS Repeated phrases refused
+PASS Partial word matches refused
+PASS Preformatted text protected
+PASS Code protected
+PASS Scripts protected
+PASS Styles protected
+PASS Unregistered shortcodes protected
+PASS Unsupported blocks refused
+PASS Unbalanced HTML refused
+PASS Quoted angle bracket in attribute parsed
+PASS Unicode anchor and offsets
+PASS Page-builder automatic editing disabled
+PASS Preview does not mutate content
+PASS Approved insertion preserves block attributes
+PASS Repeated insertion is idempotent
+PASS Duplicate destination insertion prevented
+PASS Undo preserves subsequent editorial changes
+PASS Repeated undo is idempotent
+PASS Undo refuses altered link and preserves content
+PASS Changed content after preview rejected
+PASS Unexpected save filter rolls back both content and history
+PASS Duplicate prevention ignores URL report exclusions
+PASS Permalink changes queue indexed incoming sources
+PASS Changed canonical permalink resolves without merging obsolete paths
+PASS Incremental processing re-resolves changed destination URLs
+PASS Encoded and decoded Unicode permalinks resolve
+PASS Settings constrain types, schedules, IDs, and batch size
+PASS Unauthorized content edits denied
+PASS CSV formula and control-prefix injection prevented
+PASS Atomic concurrent lease exclusion
+PASS Lease released for next request
+PASS Expired lease can be atomically recovered
+PASS Cancellation persisted
+PASS Deactivation retains data and removes cron
+PASS Reactivation schedules work without data loss
+PASS Admin page renders: kreativ-ilm
+PASS Admin page renders: kreativ-ilm-orphaned
+PASS Admin page renders: kreativ-ilm-weak
+PASS Admin page renders: kreativ-ilm-explorer
+PASS Admin page renders: kreativ-ilm-suggestions
+PASS Admin page renders: kreativ-ilm-history
+PASS Admin page renders: kreativ-ilm-settings
+PASS Uninstall retains data by default
+PASS Opted-in uninstall removes plugin data and preserves posts
+RESULT 86 passed; 0 failed
+Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/kses.php on line 2040
+Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/kses.php on line 2040
+Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/kses.php on line 2040
+Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /private/tmp/kilm-native-huxuoft5/kilm-php-current-wp-current/wp-includes/kses.php on line 2040

@@ -1,0 +1,2 @@
+Success: Deleted post 1.
+Success: Deleted post 2.

@@ -1,0 +1,59 @@
+Unpacking the package...
+Installing the plugin...
+Plugin installed successfully.
+Activating 'kreativ-internal-link-manager'...
+Plugin 'kreativ-internal-link-manager' activated.
+Success: Installed 1 of 1 plugins.
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+Deprecated: Using null as an array offset is deprecated, use an empty string instead in phar:///private/tmp/kilm-wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
