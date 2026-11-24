@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- Add links in a new related-content paragraph, preserving existing post text.
+- Require an unchanged post when undoing a newly added paragraph.
+
+## 1.0.4 — 2026-11-24
+
+- Add one-click insertion and a filter for eligible high-scoring suggestions.
+
+## 1.0.3 — 2026-11-20
+
+- Update contributor and author information.
+
 ## 1.0.2 — 2026-11-11
 
 * Renamed the plugin to Kreativ Link Audit and Editorial Suggestions, with the `kreativ-link-audit-suggestions` text domain and package slug, in response to WordPress.org review feedback.

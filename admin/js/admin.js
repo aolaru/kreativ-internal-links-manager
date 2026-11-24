@@ -129,7 +129,7 @@
 			try {
 				const result = await request('insert', {operation: preview.operation_id});
 				closeDialog();
-				document.querySelectorAll('[data-preview]').forEach(button => {
+				document.querySelectorAll('[data-preview], [data-add-link]').forEach(button => {
 					if (button.dataset.source === origin.dataset.source) { button.disabled = true; button.setAttribute('aria-describedby', 'kilm-message'); }
 				});
 				announce(result.message, false, {refresh: true, focus: true});
@@ -157,6 +157,20 @@
 		try { showPreview(await request('preview', {source: button.dataset.source, target: button.dataset.target}), button); }
 		catch (error) { announce(error.message, true, {refresh: true, focus: true}); }
 		finally { button.disabled = false; button.removeAttribute('aria-busy'); previewBusy = false; }
+	}));
+	document.querySelectorAll('[data-add-link]').forEach(button => button.addEventListener('click', async () => {
+		if (mutationPending || previewBusy || activeDialog) { return; }
+		mutationPending = true;
+		button.disabled = true;
+		button.setAttribute('aria-busy', 'true');
+		try {
+			const result = await request('insert_high_score', {source: button.dataset.source, target: button.dataset.target});
+			document.querySelectorAll('[data-preview], [data-add-link]').forEach(action => {
+				if (action.dataset.source === button.dataset.source) { action.disabled = true; action.setAttribute('aria-describedby', 'kilm-message'); }
+			});
+			announce(result.message, false, {refresh: true, focus: true});
+		} catch (error) { announce(error.message, true, {refresh: true, focus: true}); button.disabled = false; }
+		finally { button.removeAttribute('aria-busy'); mutationPending = false; }
 	}));
 	document.querySelectorAll('[data-undo]').forEach(button => button.addEventListener('click', async () => {
 		if (mutationPending || !window.confirm(`${text.confirmUndo}\n${button.getAttribute('aria-label') || ''}`)) { return; }

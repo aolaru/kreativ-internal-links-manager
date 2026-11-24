@@ -28,6 +28,9 @@ class Records {
 		global $wpdb;
 		$table = Link_Index::table( 'history' === $kind ? 'history' : 'suggestions' );
 		$where = Link_Index::visibility_sql( 's' ) . ' AND ' . Link_Index::visibility_sql( 't' );
+		if ( 'suggestions' === $kind && '1' === ( $filters['quick'] ?? '' ) ) {
+			$where .= ' AND r.insertable=1 AND r.score>=90';
+		}
 		if ( ! empty( $filters['source'] ) ) {
 			$where .= $wpdb->prepare( ' AND r.source_id=%d', $filters['source'] );
 		}

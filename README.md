@@ -1,10 +1,10 @@
 # Kreativ Link Audit and Editorial Suggestions
 
-A WordPress plugin for auditing internal content links and making reviewed, reversible editorial improvements. Version 1.0.2, GPL-2.0-or-later. Requires WordPress 6.2+ and PHP 7.4+; there are no runtime Composer dependencies or external services.
+A WordPress plugin for auditing internal content links and making reviewed, reversible editorial improvements. Version 1.0.4, GPL-2.0-or-later. Requires WordPress 6.2+ and PHP 7.4+; there are no runtime Composer dependencies or external services.
 
 ## Install
 
-Build with `python3 tools/build.py`, then upload `dist/kreativ-link-audit-suggestions-1.0.2.zip` through **Plugins → Add New → Upload Plugin**. Open **Internal Links → Settings**, choose the public post types, then start **Complete refresh** on the Dashboard. A full scan never changes published content.
+Build with `python3 tools/build.py`, then upload `dist/kreativ-link-audit-suggestions-1.0.4.zip` through **Plugins → Add New → Upload Plugin**. Open **Internal Links → Settings**, choose the public post types, then start **Complete refresh** on the Dashboard. A full scan never changes published content.
 
 The repository itself is also an installable plugin directory. Development tools, tests, Composer packages, and Git files are omitted from the release ZIP.
 
@@ -17,7 +17,7 @@ If you installed the earlier 1.0.1 review build, deactivate it before activating
 * Site-bound URL resolution through WordPress, including relative/query-relative URLs, Unicode paths, HTTP/HTTPS variants, subdirectory installations, plain and pretty permalinks, and separate self-link counts.
 * Clickable dashboard metrics, editorial health summary, orphan and weak-link reports, incoming/outgoing explorer details, search, sorting, dates, taxonomy filters by name or ID, and pagination.
 * Deterministic indexed candidate generation, weighted title/category/tag/keyword overlap, explainable score components, contextual anchor detection, and manual-review fallbacks.
-* User-bound previews, content fingerprints, source editing permissions, WordPress editor locks, transactional saves through WordPress APIs, revisions, duplicate prevention, operation history, and precise undo.
+* User-bound previews, one-click insertion for eligible suggestions scoring at least 90, content fingerprints, source editing permissions, WordPress editor locks, transactional saves through WordPress APIs, revisions, duplicate prevention, operation history, and precise undo.
 * UTF-8 CSV exports for all five report types, with spreadsheet formula protection.
 * Settings API controls for exclusions, resource limits, scheduled full scans, and optional data removal.
 * Translation template and responsive native admin controls. Dialogs use native keyboard focus containment and escaped text previews.
@@ -34,11 +34,11 @@ WordPress save/taxonomy/delete hooks enqueue work and invalidate suggestions. Ex
 
 ## Editing boundaries
 
-Automatic insertion changes one exact byte span in an existing eligible text node. It never serializes an article through DOM. A phrase must occur once, match whole words, contain at least two significant words, and stay within a single text span. Block comments, block attributes, existing anchors, code, preformatted text, and figures are not editable locations.
+Automatic insertion appends a new related-link paragraph with the destination title, leaving existing content unchanged. Eligibility still requires a unique matching phrase in supported content. The plugin does not serialize the article through DOM.
 
 Core paragraphs, headings, lists/list items, quotes, groups, columns/columns, separators, and images can coexist in supported content; image figures remain protected. Unknown blocks, shortcodes, known builder metadata/markers, malformed or complex HTML, and articles larger than 1 MiB receive manual-review suggestions. Builder provenance cannot be inferred from otherwise indistinguishable ordinary HTML; the editor conservatively recognizes known markers and never renders builder metadata.
 
-Undo requires one exact inserted link and operation marker, then confirms the restored text would occupy a supported text location. Changes elsewhere are preserved. Altered, duplicated, or unsafe-context links require manual undo. Removing plugin data does not remove links from posts.
+Undo removes a newly added paragraph only if the post has not changed since insertion. If it has changed, remove the paragraph manually. Links inserted by earlier versions retain their original undo checks. Removing plugin data does not remove links from posts.
 
 Automatic editing requires InnoDB for the WordPress posts table and plugin history table, or the official SQLite integration used in tests. On nontransactional storage, use manual editing. Third-party save hooks can have external side effects that a database rollback cannot reverse; the plugin rejects unexpected content transformations and does not attempt to undo another plugin's external actions.
 

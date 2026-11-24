@@ -144,18 +144,21 @@ $preview = Content_Editor::preview( $source, $target );
 $check( ! is_wp_error( $preview ) && get_post_field( 'post_content', $source ) === $source_content, 'Preview does not mutate content' );
 $insert = Content_Editor::insert( $preview['operation_id'] );
 $inserted = get_post_field( 'post_content', $source );
+$check( 0 === strpos( $inserted, $source_content ) && false !== strpos( substr( $inserted, strlen( $source_content ) ), 'You might also like ' ), 'Insertion adds a related paragraph without changing existing content' );
 $check( ! is_wp_error( $insert ) && false !== strpos( $inserted, 'data-kreativ-ilm=' ) && parse_blocks( $inserted )[0]['attrs'] === parse_blocks( $source_content )[0]['attrs'], 'Approved insertion preserves block attributes' );
 $check( ! is_wp_error( Content_Editor::insert( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $inserted, 'Repeated insertion is idempotent' );
 $check( is_wp_error( Content_Editor::preview( $source, $target ) ), 'Duplicate destination insertion prevented' );
 wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $inserted . '<p>Later editorial work.</p>' ) ) );
 $undo = Content_Editor::undo( $preview['operation_id'] );
-$check( ! is_wp_error( $undo ) && get_post_field( 'post_content', $source ) === $source_content . '<p>Later editorial work.</p>', 'Undo preserves subsequent editorial changes' );
+$check( is_wp_error( $undo ) && get_post_field( 'post_content', $source ) === $inserted . '<p>Later editorial work.</p>', 'Undo refuses to alter a post with later edits' );
+wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $inserted ) ) );
+$check( ! is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $source_content, 'Undo removes the exact new paragraph' );
 $check( ! is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ), 'Repeated undo is idempotent' );
 
 Suggestion_Engine::generate( $source );
 $preview = Content_Editor::preview( $source, $target );
 Content_Editor::insert( $preview['operation_id'] );
-$changed = str_replace( '>modern sans serif fonts</a>', '>different link text</a>', get_post_field( 'post_content', $source ) );
+$changed = str_replace( 'data-kreativ-ilm=', 'data-edited=', get_post_field( 'post_content', $source ) );
 wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $changed ) ) );
 $check( is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $changed, 'Undo refuses altered link and preserves content' );
 

@@ -140,6 +140,8 @@ class Admin {
 				$result = Scanner::status();
 			} elseif ( 'preview' === $task ) {
 				$result = Content_Editor::preview( absint( $_POST['source'] ?? 0 ), absint( $_POST['target'] ?? 0 ) );
+			} elseif ( 'insert_high_score' === $task ) {
+				$result = Content_Editor::insert_high_score( absint( $_POST['source'] ?? 0 ), absint( $_POST['target'] ?? 0 ) );
 			} elseif ( in_array( $task, array( 'insert', 'undo' ), true ) ) {
 				$operation = sanitize_text_field( wp_unslash( $_POST['operation'] ?? '' ) );
 				if ( ! wp_is_uuid( $operation ) ) {
@@ -166,7 +168,7 @@ class Admin {
 	 */
 	public static function filters() {
 		$filters = array();
-		foreach ( array( 'search', 'post_type', 'sort', 'order', 'after', 'before', 'kind', 'category', 'tag' ) as $key ) {
+		foreach ( array( 'search', 'post_type', 'sort', 'order', 'after', 'before', 'kind', 'category', 'tag', 'quick' ) as $key ) {
 			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only sanitized filters do not mutate state.
 			$filters[ $key ] = sanitize_text_field( wp_unslash( $_GET[ $key ] ?? '' ) );
 		} // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only report filters.
@@ -322,6 +324,9 @@ class Admin {
 			}
 		}
 		echo '<label>' . esc_html__( 'Search titles', 'kreativ-link-audit-suggestions' ) . '<input type="search" name="search" value="' . esc_attr( $filters['search'] ) . '"></label>';
+		if ( 'suggestions' === $page ) {
+			echo '<label><input type="checkbox" name="quick" value="1" ' . checked( $filters['quick'], '1', false ) . '> ' . esc_html__( 'High-scoring suggestions with an insertion point', 'kreativ-link-audit-suggestions' ) . '</label>';
+		}
 		if ( ! in_array( $page, array( 'history', 'suggestions' ), true ) ) {
 			echo '<label>' . esc_html__( 'Post type', 'kreativ-link-audit-suggestions' ) . '<select name="post_type"><option value="">' . esc_html__( 'All enabled types', 'kreativ-link-audit-suggestions' ) . '</option>';
 			foreach ( Settings::get()['post_types'] as $type ) {
@@ -454,6 +459,7 @@ class Admin {
 		self::export_link( $page, $filters );
 		if ( 'suggestions' === $page ) {
 			echo '<p>' . esc_html__( 'Local relevance uses title (35%), category (25%), tags (15%), and content keyword (25%) overlap. Scores explain editorial relevance, not search rankings. Preview never writes content.', 'kreativ-link-audit-suggestions' ) . '</p>';
+			echo '<p>' . esc_html__( 'Add link appends a new related-link paragraph for one eligible suggestion scoring at least 90. Review the source and destination first; you can undo the change from History if the post has not changed since.', 'kreativ-link-audit-suggestions' ) . '</p>';
 		}
 		$number = max( 1, absint( $_GET['paged'] ?? 1 ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		$data   = Records::query( $page, $filters, 20, ( $number - 1 ) * 20 );
@@ -467,6 +473,10 @@ class Admin {
 				if ( current_user_can( 'edit_post', $row['source_id'] ) && $row['insertable'] && hash_equals( $row['content_hash'], hash( 'sha256', get_post_field( 'post_content', $row['source_id'] ) ) ) ) {
 					/* translators: 1: source post title, 2: destination post title. */
 					echo '<button type="button" class="button" aria-label="' . esc_attr( sprintf( __( 'Preview insertion from %1$s to %2$s', 'kreativ-link-audit-suggestions' ), $row['source_title'], $row['target_title'] ) ) . '" data-preview data-source="' . esc_attr( $row['source_id'] ) . '" data-target="' . esc_attr( $row['target_id'] ) . '">' . esc_html__( 'Preview insertion', 'kreativ-link-audit-suggestions' ) . '</button>';
+					if ( (float) $row['score'] >= 90 ) {
+						/* translators: 1: source post title, 2: destination post title. */
+						echo ' <button type="button" class="button button-primary" aria-label="' . esc_attr( sprintf( __( 'Add link from %1$s to %2$s now', 'kreativ-link-audit-suggestions' ), $row['source_title'], $row['target_title'] ) ) . '" data-add-link data-source="' . esc_attr( $row['source_id'] ) . '" data-target="' . esc_attr( $row['target_id'] ) . '">' . esc_html__( 'Add link', 'kreativ-link-audit-suggestions' ) . '</button>';
+					}
 				} else {
 					echo '<span class="description">' . esc_html__( 'Manual review required. Edit the source or refresh the scan.', 'kreativ-link-audit-suggestions' ) . '</span>';
 				}
