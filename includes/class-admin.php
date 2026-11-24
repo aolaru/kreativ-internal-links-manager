@@ -49,7 +49,7 @@ class Admin {
 	 * @return void
 	 */
 	public static function menu() {
-		add_menu_page( __( 'Internal Links', 'kreativ-link-audit-suggestions' ), __( 'Internal Links', 'kreativ-link-audit-suggestions' ), 'manage_options', 'kreativ-ilm', array( __CLASS__, 'render' ), 'dashicons-admin-links', 80 );
+		add_menu_page( __( 'Internal Links', 'kreativ-link-audit-suggestions' ), __( 'Internal Links Manager', 'kreativ-link-audit-suggestions' ), 'manage_options', 'kreativ-ilm', array( __CLASS__, 'render' ), 'dashicons-admin-links', 80 );
 		foreach ( self::pages() as $key => $title ) {
 			add_submenu_page( 'kreativ-ilm', $title, $title, 'manage_options', 'dashboard' === $key ? 'kreativ-ilm' : 'kreativ-ilm-' . $key, array( __CLASS__, 'render' ) );
 		}

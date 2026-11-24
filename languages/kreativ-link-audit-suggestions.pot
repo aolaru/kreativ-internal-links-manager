@@ -1,15 +1,15 @@
-# Copyright (C) 2026 Kreativ
+# Copyright (C) 2026 KreativWP
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Kreativ Link Audit and Editorial Suggestions 1.0.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kreativ-link-audit-suggestions\n"
+"Project-Id-Version: Kreativ Link Audit and Editorial Suggestions 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kreativ-internal-link-manager\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T21:43:48+00:00\n"
+"POT-Creation-Date: 2026-11-24T08:04:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: kreativ-link-audit-suggestions\n"
@@ -19,6 +19,11 @@ msgstr ""
 msgid "Kreativ Link Audit and Editorial Suggestions"
 msgstr ""
 
+#. Plugin URI of the plugin
+#: kreativ-link-audit-suggestions.php
+msgid "https://kreativwp.com/plugins/kreativ-internal-links-audit/"
+msgstr ""
+
 #. Description of the plugin
 #: kreativ-link-audit-suggestions.php
 msgid "Scan internal content links, discover relevant linking opportunities, and safely preview, insert, and undo editorial links."
@@ -26,7 +31,7 @@ msgstr ""
 
 #. Author of the plugin
 #: kreativ-link-audit-suggestions.php
-msgid "Kreativ"
+msgid "KreativWP"
 msgstr ""
 
 #. Author URI of the plugin
@@ -61,7 +66,7 @@ msgid "Weak Links"
 msgstr ""
 
 #: includes/class-admin.php:39
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Suggestions"
 msgstr ""
 
@@ -78,8 +83,12 @@ msgid "Settings"
 msgstr ""
 
 #: includes/class-admin.php:52
-#: includes/class-admin.php:195
+#: includes/class-admin.php:197
 msgid "Internal Links"
+msgstr ""
+
+#: includes/class-admin.php:52
+msgid "Internal Links Manager"
 msgstr ""
 
 #: includes/class-admin.php:89
@@ -169,8 +178,8 @@ msgid "Completed"
 msgstr ""
 
 #: includes/class-admin.php:127
-#: includes/class-admin.php:187
-#: includes/class-content-editor.php:129
+#: includes/class-admin.php:189
+#: includes/class-content-editor.php:156
 #: includes/class-export.php:42
 msgid "Administrator access is required."
 msgstr ""
@@ -179,469 +188,506 @@ msgstr ""
 msgid "Use POST for this action."
 msgstr ""
 
-#: includes/class-admin.php:146
+#: includes/class-admin.php:148
 msgid "Invalid operation identifier."
 msgstr ""
 
-#: includes/class-admin.php:151
+#: includes/class-admin.php:153
 msgid "Unknown action."
 msgstr ""
 
-#: includes/class-admin.php:158
+#: includes/class-admin.php:160
 msgid "The operation could not finish. Check the scan status and retry."
 msgstr ""
 
 #. translators: %d: number of queued posts.
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 #, php-format
 msgid "%d posts await incremental analysis. Counts may reflect the previous content version until those updates finish."
 msgstr ""
 
-#: includes/class-admin.php:206
+#: includes/class-admin.php:208
 msgid "Analysis settings or permalinks changed. Run a complete refresh to rebuild the index."
 msgstr ""
 
-#: includes/class-admin.php:212
+#: includes/class-admin.php:214
 msgid "Analysis covers stored published content, not navigation menus, theme templates, rendered shortcodes, or page-builder metadata. Counts exclude self-links; self-links are reported separately."
 msgstr ""
 
-#: includes/class-admin.php:219
+#: includes/class-admin.php:221
 msgid "Refresh analysis cache"
 msgstr ""
 
-#: includes/class-admin.php:219
+#: includes/class-admin.php:221
 msgid "A complete scan replaces cached analysis in batches. It never changes post content."
 msgstr ""
 
-#: includes/class-admin.php:239
+#: includes/class-admin.php:241
 msgid "Content scan"
 msgstr ""
 
-#: includes/class-admin.php:239
+#: includes/class-admin.php:241
 msgid "Current scan phase progress"
 msgstr ""
 
-#: includes/class-admin.php:241
+#: includes/class-admin.php:243
 msgid "Complete refresh"
 msgstr ""
 
-#: includes/class-admin.php:242
+#: includes/class-admin.php:244
 msgid "Pause"
 msgstr ""
 
-#: includes/class-admin.php:243
+#: includes/class-admin.php:245
 msgid "Resume"
 msgstr ""
 
-#: includes/class-admin.php:244
+#: includes/class-admin.php:246
 msgid "Cancel"
 msgstr ""
 
-#: includes/class-admin.php:245
+#: includes/class-admin.php:247
 msgid "Process pending updates"
 msgstr ""
 
-#: includes/class-admin.php:249
+#: includes/class-admin.php:251
 msgid "Progress is saved after each post. You can close this page; WordPress cron continues active scans when the site receives traffic. Reports may be partial during a refresh."
 msgstr ""
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Analyzed posts"
 msgstr ""
 
-#: includes/class-admin.php:271
+#: includes/class-admin.php:273
 msgid "Internal content links"
 msgstr ""
 
-#: includes/class-admin.php:273
+#: includes/class-admin.php:275
 msgid "Average links per post"
 msgstr ""
 
-#: includes/class-admin.php:281
+#: includes/class-admin.php:283
 msgid "No incoming content links"
 msgstr ""
 
-#: includes/class-admin.php:282
+#: includes/class-admin.php:284
 msgid "Below incoming threshold"
 msgstr ""
 
-#: includes/class-admin.php:283
+#: includes/class-admin.php:285
 msgid "Excessive outgoing links"
 msgstr ""
 
-#: includes/class-admin.php:284
+#: includes/class-admin.php:286
 msgid "Available suggestions"
 msgstr ""
 
-#: includes/class-admin.php:286
+#: includes/class-admin.php:288
 msgid "Last completed scan"
 msgstr ""
 
-#: includes/class-admin.php:287
+#: includes/class-admin.php:289
 msgid "Not scanned yet"
 msgstr ""
 
-#: includes/class-admin.php:299
+#: includes/class-admin.php:301
 msgid "Linking health summary"
 msgstr ""
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Run your first scan to find content that may benefit from internal links."
 msgstr ""
 
 #. translators: 1: orphan count, 2: weak count, 3: excessive outgoing count.
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 #, php-format
 msgid "%1$d posts have no detected incoming content links; %2$d fall below your incoming threshold (including orphans); %3$d exceed your outgoing threshold."
 msgstr ""
 
-#: includes/class-admin.php:306
+#: includes/class-admin.php:308
 msgid "These are editorial review signals, not an SEO ranking score. An orphan in this report may still be reachable through menus, archives, or search."
 msgstr ""
 
-#: includes/class-admin.php:324
+#: includes/class-admin.php:326
 msgid "Search titles"
 msgstr ""
 
-#: includes/class-admin.php:326
+#: includes/class-admin.php:328
+msgid "High-scoring suggestions with an insertion point"
+msgstr ""
+
+#: includes/class-admin.php:331
 msgid "Post type"
 msgstr ""
 
-#: includes/class-admin.php:326
+#: includes/class-admin.php:331
 msgid "All enabled types"
 msgstr ""
 
-#: includes/class-admin.php:335
+#: includes/class-admin.php:340
 msgid "Published from"
 msgstr ""
 
-#: includes/class-admin.php:336
+#: includes/class-admin.php:341
 msgid "Published through"
 msgstr ""
 
-#: includes/class-admin.php:342
+#: includes/class-admin.php:347
 msgid "Category name or ID"
 msgstr ""
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:348
 msgid "Tag name or ID"
 msgstr ""
 
-#: includes/class-admin.php:348
+#: includes/class-admin.php:353
 msgid "Sort by"
 msgstr ""
 
-#: includes/class-admin.php:350
-#: includes/class-admin.php:514
-#: includes/class-admin.php:536
+#: includes/class-admin.php:355
+#: includes/class-admin.php:524
+#: includes/class-admin.php:546
 msgid "Incoming links"
 msgstr ""
 
-#: includes/class-admin.php:351
-#: includes/class-admin.php:522
+#: includes/class-admin.php:356
+#: includes/class-admin.php:532
 msgid "Outgoing links"
 msgstr ""
 
-#: includes/class-admin.php:352
+#: includes/class-admin.php:357
 msgid "Title"
 msgstr ""
 
-#: includes/class-admin.php:353
+#: includes/class-admin.php:358
 msgid "Publication date"
 msgstr ""
 
-#: includes/class-admin.php:354
+#: includes/class-admin.php:359
 msgid "Last modified"
 msgstr ""
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:363
 msgid "Order"
 msgstr ""
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:363
 msgid "Ascending"
 msgstr ""
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:363
 msgid "Descending"
 msgstr ""
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:365
 msgid "Filter"
 msgstr ""
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:365
 msgid "Reset"
 msgstr ""
 
-#: includes/class-admin.php:384
+#: includes/class-admin.php:389
 msgid "Export filtered CSV"
 msgstr ""
 
-#: includes/class-admin.php:396
+#: includes/class-admin.php:401
 msgid "No matching records. Run a scan or adjust the filters."
 msgstr ""
 
 #. translators: %d: record count.
-#: includes/class-admin.php:400
+#: includes/class-admin.php:405
 msgid "Report pages"
 msgstr ""
 
 #. translators: %d: record count.
-#: includes/class-admin.php:400
+#: includes/class-admin.php:405
 #, php-format
 msgid "%d records"
 msgstr ""
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:431
 msgid "An orphan means no incoming internal content links were detected by this plugin. It does not mean the page is inaccessible to users or search engines."
 msgstr ""
 
-#: includes/class-admin.php:432
-#: includes/class-admin.php:460
+#: includes/class-admin.php:437
+#: includes/class-admin.php:466
 msgid "Scrollable link report"
 msgstr ""
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:437
 msgid "Internal content link report"
 msgstr ""
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Post"
 msgstr ""
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Published / modified"
 msgstr ""
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Incoming"
 msgstr ""
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Outgoing / unique / self"
 msgstr ""
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:438
 msgid "Status"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "(no title)"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "Edit Post"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "View Post"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "Orphaned"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "Weakly linked"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "Linked"
 msgstr ""
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:444
 msgid "View Suggestions"
 msgstr ""
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:461
 msgid "Local relevance uses title (35%), category (25%), tags (15%), and content keyword (25%) overlap. Scores explain editorial relevance, not search rankings. Preview never writes content."
 msgstr ""
 
-#: includes/class-admin.php:460
+#: includes/class-admin.php:462
+msgid "Add link appends a new related-link paragraph for one eligible suggestion scoring at least 90. Review the source and destination first; you can undo the change from History if the post has not changed since."
+msgstr ""
+
+#: includes/class-admin.php:466
 msgid "Source → destination"
 msgstr ""
 
-#: includes/class-admin.php:460
+#: includes/class-admin.php:466
 msgid "Anchor and context"
 msgstr ""
 
-#: includes/class-admin.php:460
+#: includes/class-admin.php:466
 msgid "Details"
 msgstr ""
 
-#: includes/class-admin.php:460
+#: includes/class-admin.php:466
 msgid "Action"
 msgstr ""
 
 #. translators: 1: source post title, 2: destination post title.
-#: includes/class-admin.php:469
+#: includes/class-admin.php:475
 #, php-format
 msgid "Preview insertion from %1$s to %2$s"
 msgstr ""
 
 #. translators: 1: source post title, 2: destination post title.
-#: includes/class-admin.php:469
+#: includes/class-admin.php:475
 msgid "Preview insertion"
 msgstr ""
 
-#: includes/class-admin.php:471
+#. translators: 1: source post title, 2: destination post title.
+#: includes/class-admin.php:478
+#, php-format
+msgid "Add link from %1$s to %2$s now"
+msgstr ""
+
+#. translators: 1: source post title, 2: destination post title.
+#: includes/class-admin.php:478
+msgid "Add link"
+msgstr ""
+
+#: includes/class-admin.php:481
 msgid "Manual review required. Edit the source or refresh the scan."
 msgstr ""
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:485
 msgid "Deleted user"
 msgstr ""
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:485
 msgid "Undone"
 msgstr ""
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:485
 msgid "Inserted"
 msgstr ""
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:485
 msgid "Needs review"
 msgstr ""
 
 #. translators: 1: source post title, 2: destination post title.
-#: includes/class-admin.php:479
+#: includes/class-admin.php:489
 #, php-format
 msgid "Undo link from %1$s to %2$s"
 msgstr ""
 
 #. translators: 1: source post title, 2: destination post title.
-#: includes/class-admin.php:479
+#: includes/class-admin.php:489
 msgid "Undo link"
 msgstr ""
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:491
 msgid "You do not have permission to edit this source post."
 msgstr ""
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:511
 msgid "This published post is unavailable for analysis."
 msgstr ""
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:514
 msgid "Find incoming opportunities"
 msgstr ""
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:514
 msgid "Find outgoing opportunities"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Outgoing links (including self-links)"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Scrollable post links"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Post link details"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Source"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Destination"
 msgstr ""
 
-#: includes/class-admin.php:536
+#: includes/class-admin.php:546
 msgid "Anchor"
 msgstr ""
 
-#: includes/class-content-editor.php:27
+#: includes/class-content-editor.php:31
+msgid "Only insertable suggestions scoring at least 90 can be added with one click."
+msgstr ""
+
+#: includes/class-content-editor.php:45
 msgid "You cannot modify this published content."
 msgstr ""
 
-#: includes/class-content-editor.php:31
+#: includes/class-content-editor.php:49
 msgid "Another editor is working on this post. Try again later."
 msgstr ""
 
-#: includes/class-content-editor.php:34
+#: includes/class-content-editor.php:52
 msgid "Automatic editing requires transactional storage for posts and history. Use the WordPress editor on this database."
 msgstr ""
 
-#: includes/class-content-editor.php:74
+#: includes/class-content-editor.php:92
 msgid "This destination is already linked or unavailable."
 msgstr ""
 
-#: includes/class-content-editor.php:80
+#: includes/class-content-editor.php:98
 msgid "This suggestion needs to be refreshed before insertion."
 msgstr ""
 
-#: includes/class-content-editor.php:136
-msgid "You cannot edit this source."
+#: includes/class-content-editor.php:108
+msgid "The destination needs a title before a link can be added."
 msgstr ""
 
-#: includes/class-content-editor.php:138
-msgid "This link was already inserted."
-msgstr ""
-
-#: includes/class-content-editor.php:138
-msgid "This operation has already been used. Create a new preview."
-msgstr ""
-
-#: includes/class-content-editor.php:142
-msgid "The preview expired. Preview the suggestion again."
-msgstr ""
-
-#: includes/class-content-editor.php:146
-#: includes/class-content-editor.php:230
-msgid "This post is being modified. Retry shortly."
-msgstr ""
-
-#: includes/class-content-editor.php:160
-msgid "Content or destination changed after preview. Create a new preview."
+#. translators: %s: link to the suggested post.
+#: includes/class-content-editor.php:112
+#, php-format
+msgid "You might also like %s"
 msgstr ""
 
 #: includes/class-content-editor.php:163
+msgid "You cannot edit this source."
+msgstr ""
+
+#: includes/class-content-editor.php:165
+msgid "This link was already inserted."
+msgstr ""
+
+#: includes/class-content-editor.php:165
+msgid "This operation has already been used. Create a new preview."
+msgstr ""
+
+#: includes/class-content-editor.php:169
+msgid "The preview expired. Preview the suggestion again."
+msgstr ""
+
+#: includes/class-content-editor.php:173
+#: includes/class-content-editor.php:257
+msgid "This post is being modified. Retry shortly."
+msgstr ""
+
+#: includes/class-content-editor.php:187
+msgid "Content or destination changed after preview. Create a new preview."
+msgstr ""
+
+#: includes/class-content-editor.php:190
 msgid "The destination is already linked."
 msgstr ""
 
-#: includes/class-content-editor.php:167
+#: includes/class-content-editor.php:194
 msgid "The content location is no longer safe."
 msgstr ""
 
-#: includes/class-content-editor.php:193
+#: includes/class-content-editor.php:220
 msgid "Link inserted. You can undo it in History."
 msgstr ""
 
-#: includes/class-content-editor.php:216
+#: includes/class-content-editor.php:243
 msgid "This change was not found."
 msgstr ""
 
-#: includes/class-content-editor.php:223
+#: includes/class-content-editor.php:250
 msgid "This change is already undone."
 msgstr ""
 
-#: includes/class-content-editor.php:226
+#: includes/class-content-editor.php:253
 msgid "This change requires manual review."
 msgstr ""
 
-#: includes/class-content-editor.php:249
-msgid "Link removed. Later edits were preserved."
+#: includes/class-content-editor.php:276
+msgid "Link removed."
 msgstr ""
 
-#: includes/class-content-editor.php:269
+#: includes/class-content-editor.php:296
 msgid "The inserted link was changed or duplicated. Automatic undo would be ambiguous; edit the post manually."
 msgstr ""
 
-#: includes/class-content-editor.php:282
+#: includes/class-content-editor.php:300
+msgid "The post changed after the link was added. Remove the related paragraph manually."
+msgstr ""
+
+#: includes/class-content-editor.php:315
 msgid "The link is no longer in a safely editable text location. Undo it manually."
 msgstr ""
 
-#: includes/class-content-editor.php:305
+#: includes/class-content-editor.php:338
 msgid "WordPress could not save the post."
 msgstr ""
 
-#: includes/class-content-editor.php:309
+#: includes/class-content-editor.php:342
 msgid "A content filter altered the proposed change. The operation was rolled back; use the editor instead."
 msgstr ""
 

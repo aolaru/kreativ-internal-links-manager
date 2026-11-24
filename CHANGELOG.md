@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.5 — 2026-11-24
 
 - Add links in a new related-content paragraph, preserving existing post text.
 - Require an unchanged post when undoing a newly added paragraph.
+- Rename the admin menu to Internal Links Manager.
 
 ## 1.0.4 — 2026-11-24
 

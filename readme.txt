@@ -4,7 +4,7 @@ Tags: internal links, orphaned content, link suggestions, content audit
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,8 +35,8 @@ Suggestions use bounded indexed candidate sets rather than comparing every post 
 
 1. Upload the plugin folder to /wp-content/plugins/, or install the ZIP through Plugins > Add New > Upload Plugin.
 2. Activate Kreativ Link Audit and Editorial Suggestions.
-3. Open Internal Links > Settings and choose the public post types to analyze.
-4. Open Internal Links > Dashboard and select Complete refresh.
+3. Open Internal Links Manager > Settings and choose the public post types to analyze.
+4. Open Internal Links Manager > Dashboard and select Complete refresh.
 5. Review reports and suggestions. Preview an insertion, or select Add link for an eligible high-scoring suggestion. The plugin adds a new related-link paragraph at the end of the source post. Undo is available in History while the post remains unchanged.
 
 == Frequently Asked Questions ==
@@ -67,6 +67,10 @@ Data is retained by default. Enable Delete plugin data on uninstall to remove th
 The plugin makes no external requests and collects no telemetry. Analysis and change history stay in the site's WordPress database. History stores post IDs, administrator IDs, timestamps, hashes, and reversible link patches. WordPress revisions remain compatible. CSV exports are initiated by administrators.
 
 == Changelog ==
+
+= 1.0.5 =
+* Add suggested links in a separate paragraph, preserving existing post text.
+* Rename the admin menu to Internal Links Manager.
 
 = 1.0.4 =
 * Add one-click insertion and filtering for eligible suggestions scoring at least 90.
