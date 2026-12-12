@@ -34,11 +34,11 @@ WordPress save/taxonomy/delete hooks enqueue work and invalidate suggestions. Ex
 
 ## Editing boundaries
 
-Automatic insertion appends a new related-link paragraph with the destination title, leaving existing content unchanged. Eligibility still requires a unique matching phrase in supported content. The plugin does not serialize the article through DOM.
+Automatic insertion appends a new related-link paragraph with the destination title, leaving existing content unchanged. The source must have supported, safely editable content; no existing matching phrase is required. The plugin does not serialize the article through DOM.
 
 Core paragraphs, headings, lists/list items, quotes, groups, columns/columns, separators, and images can coexist in supported content; image figures remain protected. Unknown blocks, shortcodes, known builder metadata/markers, malformed or complex HTML, and articles larger than 1 MiB receive manual-review suggestions. Builder provenance cannot be inferred from otherwise indistinguishable ordinary HTML; the editor conservatively recognizes known markers and never renders builder metadata.
 
-Undo removes a newly added paragraph only if the post has not changed since insertion. If it has changed, remove the paragraph manually. Links inserted by earlier versions retain their original undo checks. Removing plugin data does not remove links from posts.
+Undo removes an unchanged related paragraph when it remains at a safe content boundary, preserving other supported edits. Modified, duplicated, or unsafe paragraphs require manual removal. Links inserted by earlier versions retain their original undo checks. Removing plugin data does not remove links from posts.
 
 Automatic editing requires InnoDB for the WordPress posts table and plugin history table, or the official SQLite integration used in tests. On nontransactional storage, use manual editing. Third-party save hooks can have external side effects that a database rollback cannot reverse; the plugin rejects unexpected content transformations and does not attempt to undo another plugin's external actions.
 

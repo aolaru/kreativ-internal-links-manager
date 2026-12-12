@@ -97,7 +97,7 @@ class Content_Editor {
 		if ( ! $suggestion || ! $suggestion['insertable'] || ! hash_equals( $suggestion['content_hash'], hash( 'sha256', $source->post_content ) ) ) {
 			return new \WP_Error( 'stale', __( 'This suggestion needs to be refreshed before insertion.', 'kreativ-link-audit-suggestions' ) );
 		}
-		$location = Content_Parser::locate( $source, $suggestion['anchor'] );
+		$location = Content_Parser::locations( $source );
 		if ( is_wp_error( $location ) ) {
 			return $location;
 		}
@@ -189,8 +189,8 @@ class Content_Editor {
 			if ( Link_Index::has_link( $source->ID, $target->ID ) ) {
 				throw new \RuntimeException( esc_html__( 'The destination is already linked.', 'kreativ-link-audit-suggestions' ) );
 			}
-			$location = ! empty( $preview['new_paragraph'] ) ? Content_Parser::locations( $source ) : Content_Parser::locate( $source, $preview['original_text'] );
-			if ( is_wp_error( $location ) || ( ! empty( $preview['new_paragraph'] ) ? strlen( $source->post_content ) !== $preview['offset'] : $location['offset'] !== $preview['offset'] ) ) {
+			$location = Content_Parser::locations( $source );
+			if ( is_wp_error( $location ) || strlen( $source->post_content ) !== $preview['offset'] ) {
 				throw new \RuntimeException( esc_html__( 'The content location is no longer safe.', 'kreativ-link-audit-suggestions' ) );
 			}
 			$after = substr_replace( $source->post_content, $preview['inserted_html'], $preview['offset'], strlen( $preview['original_text'] ) );
@@ -296,10 +296,17 @@ class Content_Editor {
 			return new \WP_Error( 'conflict', __( 'The inserted link was changed or duplicated. Automatic undo would be ambiguous; edit the post manually.', 'kreativ-link-audit-suggestions' ) );
 		}
 		if ( '' === $row['original_text'] ) {
-			if ( ! hash_equals( $row['after_hash'], hash( 'sha256', $content ) ) ) {
-				return new \WP_Error( 'conflict', __( 'The post changed after the link was added. Remove the related paragraph manually.', 'kreativ-link-audit-suggestions' ) );
+			$offset = strpos( $content, $row['inserted_html'] );
+			$before = substr( $content, 0, $offset );
+			$after  = substr( $content, $offset + strlen( $row['inserted_html'] ) );
+			foreach ( array( $before, $after ) as $fragment ) {
+				$candidate               = clone $post;
+				$candidate->post_content = $fragment;
+				if ( is_wp_error( Content_Parser::locations( $candidate ) ) ) {
+					return new \WP_Error( 'conflict', __( 'The related paragraph is no longer at a safe content boundary. Remove it manually.', 'kreativ-link-audit-suggestions' ) );
+				}
 			}
-			return substr_replace( $content, '', strpos( $content, $row['inserted_html'] ), strlen( $row['inserted_html'] ) );
+			return $before . $after;
 		}
 		$offset                  = strpos( $content, $row['inserted_html'] );
 		$candidate               = clone $post;
@@ -314,6 +321,7 @@ class Content_Editor {
 		}
 		return new \WP_Error( 'conflict', __( 'The link is no longer in a safely editable text location. Undo it manually.', 'kreativ-link-audit-suggestions' ) );
 	}
+
 
 	/**
 	 * Save through WordPress APIs and reject unexpected filter transformations.

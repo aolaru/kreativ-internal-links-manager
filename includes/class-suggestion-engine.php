@@ -153,37 +153,19 @@ class Suggestion_Engine {
 	}
 
 	/**
-	 * Find a unique existing title phrase or return a manual-review suggestion.
+	 * Assess whether a new related paragraph can be appended safely.
 	 *
 	 * @param mixed $source Source post or ID, as required by the caller.
 	 * @param mixed $target Destination post or ID, as required by the caller.
 	 * @return array
 	 */
 	private static function anchor( $source, $target ) {
-		$title      = html_entity_decode( wp_strip_all_tags( $target->post_title ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
-		$phrases    = array( $title );
-		$words      = preg_split( '/\s+/u', trim( $title ) );
-		$word_count = count( $words );
-		for ( $length = min( 6, count( $words ) ); $length >= 2; --$length ) {
-			for ( $i = 0; $i <= $word_count - $length; ++$i ) {
-				$phrases[] = implode( ' ', array_slice( $words, $i, $length ) );
-			}
-		}
-		foreach ( array_slice( array_unique( $phrases ), 0, 60 ) as $phrase ) {
-			$location = Content_Parser::locate( $source, $phrase );
-			if ( ! is_wp_error( $location ) ) {
-				return array(
-					'anchor'     => $location['text'],
-					'passage'    => $location['passage'],
-					'insertable' => 1,
-				);
-			}
-		}
+		$title  = html_entity_decode( wp_strip_all_tags( $target->post_title ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
 		$reason = Content_Parser::locations( $source );
 		return array(
 			'anchor'     => wp_html_excerpt( $title, 180, '' ),
-			'passage'    => is_wp_error( $reason ) ? $reason->get_error_message() : __( 'No unique matching plain-text phrase. Review and edit the source manually.', 'kreativ-link-audit-suggestions' ),
-			'insertable' => 0,
+			'passage'    => is_wp_error( $reason ) ? $reason->get_error_message() : ( '' === trim( $title ) ? __( 'The destination needs a title.', 'kreativ-link-audit-suggestions' ) : __( 'A new related-link paragraph will be added at the end.', 'kreativ-link-audit-suggestions' ) ),
+			'insertable' => ! is_wp_error( $reason ) && '' !== trim( $title ) ? 1 : 0,
 		);
 	}
 

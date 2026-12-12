@@ -1,0 +1,37 @@
+{
+  "fixture_root": "/tmp/kilm-native-rrj4bmmx",
+  "database": "8.4.13",
+  "matrix": [
+    {
+      "name": "kilm-php74-wp62",
+      "php": "7.4.33",
+      "wordpress": "6.2",
+      "database": "8.4.13",
+      "database_user": "kilm_fixture@localhost"
+    },
+    {
+      "name": "kilm-php74-wp-current",
+      "php": "7.4.33",
+      "wordpress": "7.2",
+      "database": "8.4.13",
+      "database_user": "kilm_fixture@localhost"
+    },
+    {
+      "name": "kilm-php-current-wp62",
+      "php": "8.5.3",
+      "wordpress": "6.2",
+      "database": "8.4.13",
+      "database_user": "kilm_fixture@localhost"
+    },
+    {
+      "name": "kilm-php-current-wp-current",
+      "php": "8.5.3",
+      "wordpress": "7.2",
+      "database": "8.4.13",
+      "database_user": "kilm_fixture@localhost"
+    }
+  ],
+  "failures": [],
+  "plugin_zip_sha256": "46ccd460895233d184489e419cb35f56e486a1ad45a8886c4e160ec83c46d531",
+  "authentication": "caching_sha2_password; schema-scoped fixture account over a private Unix socket"
+}

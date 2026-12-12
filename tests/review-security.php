@@ -56,10 +56,17 @@ if ( ! defined( 'WP_CLI' ) || ! WP_CLI || ! getenv( 'KREATIV_ILM_TEST_SITE' ) ) 
 		}
 		$post = clone get_post( $source ); $post->post_content = "<p>secure typography fonts\xff</p>";
 		$check( is_wp_error( Content_Parser::locate( $post, 'secure typography fonts' ) ), 'Invalid UTF-8 fails closed without a text patch' );
+		$post->post_content = '<!-- wp:group --><div><p>Safe text</p></div>';
+		$check( is_wp_error( Content_Parser::locations( $post ) ), 'Unclosed block comments cannot be used for automatic insertion' );
 		foreach ( array( '=SUM(1)', '+SUM(1)', '-SUM(1)', '@SUM(1)', "\t=SUM(1)", "\r=SUM(1)", "\n=SUM(1)", "\xef\xbb\xbf=SUM(1)", "  =SUM(1)", "=SUM(1)\xff" ) as $value ) {
 			$safe = Export::safe_cell( $value );
 			$check( '' === $safe || "'" === $safe[0], 'CSV formula prefix is neutralized: ' . bin2hex( substr( $value, 0, 4 ) ) );
 		}
+		$no_phrase = '<p>Readable design layouts for independent publishers.</p>';
+		wp_update_post( array( 'ID' => $source, 'post_content' => $no_phrase ) ); $refresh();
+		$no_phrase_suggestion = Records::query( 'suggestions', array( 'source' => $source, 'target' => $target ) );
+		$check( 1 === $no_phrase_suggestion['total'] && ! is_wp_error( Content_Editor::preview( $source, $target ) ), 'Supported content is eligible without a matching phrase' );
+		wp_update_post( array( 'ID' => $source, 'post_content' => $original ) );
 		$refresh(); $preview = Content_Editor::preview( $source, $target );
 		$check( ! is_wp_error( $preview ), 'Authorized preview is available' );
 		$suggestions = Link_Index::table( 'suggestions' );

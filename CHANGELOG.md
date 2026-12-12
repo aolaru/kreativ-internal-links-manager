@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6 — Unreleased
+
+- Allow related paragraphs in supported content without requiring an existing matching phrase.
+- Preserve supported later edits when undoing an unchanged paragraph at a safe boundary.
+
 ## 1.0.5 — 2026-11-24
 
 - Add links in a new related-content paragraph, preserving existing post text.

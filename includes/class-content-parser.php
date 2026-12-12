@@ -97,6 +97,27 @@ class Content_Parser {
 	}
 
 	/**
+	 * Reject fragments that split Gutenberg block comments.
+	 *
+	 * @param string $content Content or independently editable fragment.
+	 * @return bool
+	 */
+	public static function balanced_blocks( $content ) {
+		preg_match_all( '~<!--\s*(/?)wp:([a-z0-9_-]+(?:/[a-z0-9_-]+)?)(?:\s+.*?)?\s*(/?)-->~s', $content, $matches, PREG_SET_ORDER );
+		$stack = array();
+		foreach ( $matches as $match ) {
+			if ( '/' === $match[1] ) {
+				if ( array_pop( $stack ) !== $match[2] ) {
+					return false;
+				}
+			} elseif ( '/' !== ( $match[3] ?? '' ) ) {
+				$stack[] = $match[2];
+			}
+		}
+		return empty( $stack );
+	}
+
+	/**
 	 * Tokenize supported HTML into eligible text spans with byte offsets.
 	 *
 	 * @param WP_Post $post Stored published post.
@@ -115,7 +136,7 @@ class Content_Parser {
 				return new \WP_Error( 'builder', __( 'Page-builder content requires manual editing.', 'kreativ-link-audit-suggestions' ) );
 			}
 		}
-		if ( preg_match( '/\[\/?[\p{L}_][^\]]*\]/u', $content ) || ! self::blocks_supported( parse_blocks( $content ) ) ) {
+		if ( preg_match( '/\[\/?[\p{L}_][^\]]*\]/u', $content ) || ! self::balanced_blocks( $content ) || ! self::blocks_supported( parse_blocks( $content ) ) ) {
 			return new \WP_Error( 'structure', __( 'Shortcodes or unsupported blocks require manual editing.', 'kreativ-link-audit-suggestions' ) );
 		}
 		// Tokenize tags with quoted attributes; retain original byte offsets and bytes.

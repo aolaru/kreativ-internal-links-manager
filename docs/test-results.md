@@ -1,5 +1,13 @@
 # Executed verification
 
+## 1.0.6 — linking eligibility and undo
+
+The 2026-12-12 review of the first page of Kreativ Font suggestions showed high-scoring examples blocked by ambiguous or complex HTML. These remain manual-review cases. An existing matching phrase is no longer required when the source passes supported-content checks. A complete refresh is needed to regenerate older cached suggestions.
+
+The functional matrix passed on MySQL 8.4.13, PHP 7.4.33/8.5.3, and WordPress 6.2/7.2. The browser suite passed 30 accessibility audits and 96 checks. Those runs used package SHA-256 `46ccd460895233d184489e419cb35f56e486a1ad45a8886c4e160ec83c46d531`; the final package differs only in its `Tested up to` readme header and has SHA-256 `b4755998d950a54fa68089cfbd64835f4e5ba0caa064deac927fc36b1f1c3d7c`. The final package passed the WordPress 7.2/PHP 8.5.3 matrix and default and experimental Plugin Check. Results are in `docs/results/1.0.6-review/`.
+
+Bulk insertion remains deferred: the relevance score is not a guarantee of editorial suitability, and the reviewed high-scoring examples include complex markup requiring human review.
+
 Recorded on 2026-10-30. All WordPress sites used disposable fixture content outside the repository. No production WordPress content was modified.
 
 ## Final security, accessibility, and directory-readiness review — 1.0.1

@@ -325,7 +325,7 @@ class Admin {
 		}
 		echo '<label>' . esc_html__( 'Search titles', 'kreativ-link-audit-suggestions' ) . '<input type="search" name="search" value="' . esc_attr( $filters['search'] ) . '"></label>';
 		if ( 'suggestions' === $page ) {
-			echo '<label><input type="checkbox" name="quick" value="1" ' . checked( $filters['quick'], '1', false ) . '> ' . esc_html__( 'High-scoring suggestions with an insertion point', 'kreativ-link-audit-suggestions' ) . '</label>';
+			echo '<label><input type="checkbox" name="quick" value="1" ' . checked( $filters['quick'], '1', false ) . '> ' . esc_html__( 'High-scoring suggestions eligible for insertion', 'kreativ-link-audit-suggestions' ) . '</label>';
 		}
 		if ( ! in_array( $page, array( 'history', 'suggestions' ), true ) ) {
 			echo '<label>' . esc_html__( 'Post type', 'kreativ-link-audit-suggestions' ) . '<select name="post_type"><option value="">' . esc_html__( 'All enabled types', 'kreativ-link-audit-suggestions' ) . '</option>';
@@ -459,7 +459,7 @@ class Admin {
 		self::export_link( $page, $filters );
 		if ( 'suggestions' === $page ) {
 			echo '<p>' . esc_html__( 'Local relevance uses title (35%), category (25%), tags (15%), and content keyword (25%) overlap. Scores explain editorial relevance, not search rankings. Preview never writes content.', 'kreativ-link-audit-suggestions' ) . '</p>';
-			echo '<p>' . esc_html__( 'Add link appends a new related-link paragraph for one eligible suggestion scoring at least 90. Review the source and destination first; you can undo the change from History if the post has not changed since.', 'kreativ-link-audit-suggestions' ) . '</p>';
+			echo '<p>' . esc_html__( 'Add link appends a new related-link paragraph for one eligible suggestion scoring at least 90. Review the source and destination first. History can undo an unchanged paragraph when its location remains safe.', 'kreativ-link-audit-suggestions' ) . '</p>';
 		}
 		$number = max( 1, absint( $_GET['paged'] ?? 1 ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		$data   = Records::query( $page, $filters, 20, ( $number - 1 ) * 20 );

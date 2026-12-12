@@ -148,11 +148,16 @@ $check( 0 === strpos( $inserted, $source_content ) && false !== strpos( substr( 
 $check( ! is_wp_error( $insert ) && false !== strpos( $inserted, 'data-kreativ-ilm=' ) && parse_blocks( $inserted )[0]['attrs'] === parse_blocks( $source_content )[0]['attrs'], 'Approved insertion preserves block attributes' );
 $check( ! is_wp_error( Content_Editor::insert( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $inserted, 'Repeated insertion is idempotent' );
 $check( is_wp_error( Content_Editor::preview( $source, $target ) ), 'Duplicate destination insertion prevented' );
+$added = substr( $inserted, strlen( $source_content ) );
+$duplicated = $inserted . $added;
+wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $duplicated ) ) );
+$check( is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $duplicated, 'Undo refuses duplicated paragraphs' );
+$wrapped = $source_content . '<!-- wp:group --><div class="wp-block-group">' . $added . '</div><!-- /wp:group -->';
+wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $wrapped ) ) );
+$check( is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $wrapped, 'Undo refuses a paragraph moved into another block' );
 wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $inserted . '<p>Later editorial work.</p>' ) ) );
 $undo = Content_Editor::undo( $preview['operation_id'] );
-$check( is_wp_error( $undo ) && get_post_field( 'post_content', $source ) === $inserted . '<p>Later editorial work.</p>', 'Undo refuses to alter a post with later edits' );
-wp_update_post( wp_slash( array( 'ID' => $source, 'post_content' => $inserted ) ) );
-$check( ! is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ) && get_post_field( 'post_content', $source ) === $source_content, 'Undo removes the exact new paragraph' );
+$check( ! is_wp_error( $undo ) && get_post_field( 'post_content', $source ) === $source_content . '<p>Later editorial work.</p>', 'Undo removes the paragraph and preserves later edits' );
 $check( ! is_wp_error( Content_Editor::undo( $preview['operation_id'] ) ), 'Repeated undo is idempotent' );
 
 Suggestion_Engine::generate( $source );

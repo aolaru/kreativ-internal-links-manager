@@ -2,9 +2,9 @@
 Contributors: anolaru
 Tags: internal links, orphaned content, link suggestions, content audit
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,7 +38,7 @@ Suggestions use a bounded selection of candidates and may not include every rele
 2. Activate Kreativ Link Audit and Editorial Suggestions.
 3. Open Internal Links Manager > Settings and choose the public post types to analyze.
 4. Open Internal Links Manager > Dashboard and select Complete refresh.
-5. Review reports and suggestions. Preview an insertion, or select Add link for an eligible high-scoring suggestion. The plugin adds a new related-link paragraph at the end of the source post. Undo is available in History while the post remains unchanged.
+5. Review reports and suggestions. Preview an insertion, or select Add link for an eligible high-scoring suggestion. The plugin adds a related-link paragraph at the end of the source post. Undo is available in History when the paragraph remains unchanged and safely placed.
 
 == Frequently Asked Questions ==
 
@@ -46,10 +46,10 @@ Suggestions use a bounded selection of candidates and may not include every rele
 No. Only a user-initiated insertion or undo changes a post. Each operation requires administrator access, permission to edit the source post, and a valid nonce.
 
 = What can automatic insertion edit? =
-The plugin appends a new paragraph containing the destination title and link. Existing content is preserved. Eligibility still requires a unique matching phrase in supported content; complex HTML, shortcodes, builder content, unsupported blocks, and ambiguous phrases require manual editing.
+The plugin appends a new paragraph containing the destination title and link. Existing content is preserved and a matching phrase is not required. Complex HTML, shortcodes, builder content, and unsupported blocks require manual editing.
 
 = How does undo work? =
-Each insertion has an operation marker and an exact stored patch. Undo removes the new paragraph when the post has not changed since insertion. If the post has changed, remove the paragraph manually. Earlier links retain their original undo checks.
+Each insertion has an operation marker and an exact stored patch. Undo removes an unchanged related paragraph if it remains at a safe content boundary, preserving other supported edits. If it was modified, duplicated, or moved to an unsafe location, remove it manually. Earlier links retain their original undo checks.
 
 = Will it work on large sites? =
 Scans use keyset pagination, configurable batches, bounded candidate selection, and indexed custom tables. Actual timings depend on hosting and content. See the source repository's testing notes for measured results and reproducible load scripts. No shared-hosting performance guarantee is implied.
@@ -68,6 +68,10 @@ Data is retained by default. Enable Delete plugin data on uninstall to remove th
 The plugin makes no external requests and collects no telemetry. Analysis and change history stay in the site's WordPress database. History stores post IDs, administrator IDs, timestamps, hashes, and reversible link patches. WordPress revisions remain compatible. CSV exports are initiated by administrators.
 
 == Changelog ==
+
+= 1.0.6 =
+* Allow safe paragraph insertion without an existing matching phrase.
+* Preserve supported later edits when undoing an unchanged related paragraph.
 
 = 1.0.5 =
 * Add suggested links in a separate paragraph, preserving existing post text.
