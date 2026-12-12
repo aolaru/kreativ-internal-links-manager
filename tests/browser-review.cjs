@@ -110,9 +110,18 @@ const check = (value, label) => { assert.ok(value, label); report.checks.push(la
 		const undo = page.locator(`[data-undo="${operation}"]`);
 		await undo.focus();
 		await Promise.all([page.waitForEvent('dialog').then(dialog => dialog.accept()), page.keyboard.press('Enter')]);
-		await page.waitForFunction(() => document.getElementById('kilm-message').textContent.includes('Later edits were preserved'));
+		await page.waitForFunction(() => document.getElementById('kilm-message').textContent.includes('Link removed.'));
 		check(await isFocused(page.locator('#kilm-message')), 'Keyboard-confirmed undo keeps focus on its result');
 		await audit('successful undo feedback');
+
+		await page.goto(url('suggestions', {source: fixtures.quick_source, quick: '1'}));
+		const quickButton = page.locator(`[data-add-link][data-source="${fixtures.quick_source}"][data-target="${fixtures.target}"]`);
+		check(await quickButton.isVisible(), 'High-scoring filter exposes the one-click action');
+		await audit('one-click suggestions');
+		await quickButton.focus(); await page.keyboard.press('Enter');
+		await page.waitForFunction(() => document.getElementById('kilm-message').textContent.includes('Link inserted'));
+		check(await isFocused(page.locator('#kilm-message')), 'One-click insertion announces success with focus');
+		check(await quickButton.isDisabled(), 'One-click action is disabled after insertion');
 
 		await page.goto(url('settings'));
 		await page.locator('[data-scan="start"]').focus(); await page.keyboard.press('Enter');

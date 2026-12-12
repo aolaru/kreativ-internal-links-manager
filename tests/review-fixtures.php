@@ -25,6 +25,7 @@ if ( ! defined( 'WP_CLI' ) || ! WP_CLI || ! getenv( 'KREATIV_ILM_TEST_SITE' ) ) 
 	$target = $make( 'Accessible Typography Fonts', '<p>Accessible typography fonts improve readable layouts and design.</p>' );
 	$body = '<!-- wp:paragraph --><p>Explore accessible typography fonts for readable layouts and design.</p><!-- /wp:paragraph -->';
 	$source = $make( 'Accessible Typography Fonts Tutorial', $body );
+	$quick_source = $make( 'Accessible Typography Fonts Guide', $body );
 	$history_source = $make( 'Accessible Typography Fonts Examples', $body );
 	$untitled = $make( '', '<p>An untitled article for report accessibility.</p>' );
 	$xss = $make( 'Safe title', '<p>Report escaping fixture.</p>' );
@@ -40,5 +41,7 @@ if ( ! defined( 'WP_CLI' ) || ! WP_CLI || ! getenv( 'KREATIV_ILM_TEST_SITE' ) ) 
 	$result = Content_Editor::insert( $preview['operation_id'] );
 	if ( is_wp_error( $result ) ) { WP_CLI::error( $result->get_error_message() ); }
 	Suggestion_Engine::generate( $source );
-	echo wp_json_encode( array( 'source' => $source, 'target' => $target, 'history_source' => $history_source, 'history_operation' => $preview['operation_id'], 'untitled' => $untitled, 'xss' => $xss, 'csv' => $csv ) );
+	Suggestion_Engine::generate( $quick_source );
+	$wpdb->update( Link_Index::table( 'suggestions' ), array( 'score' => 95 ), array( 'source_id' => $quick_source, 'target_id' => $target ) );
+	echo wp_json_encode( array( 'source' => $source, 'quick_source' => $quick_source, 'target' => $target, 'history_source' => $history_source, 'history_operation' => $preview['operation_id'], 'untitled' => $untitled, 'xss' => $xss, 'csv' => $csv ) );
 } )();

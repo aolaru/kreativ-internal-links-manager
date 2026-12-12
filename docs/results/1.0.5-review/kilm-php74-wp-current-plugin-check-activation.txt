@@ -1,0 +1,2 @@
+Plugin 'plugin-check' activated.
+Success: Activated 1 of 1 plugins.

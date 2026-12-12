@@ -1,0 +1,16 @@
+{
+  "fixture_root": "/tmp/kilm-native-eljt7d3g",
+  "database": "8.4.13",
+  "matrix": [
+    {
+      "name": "kilm-php-current-wp-current",
+      "php": "8.5.3",
+      "wordpress": "7.1.5",
+      "database": "8.4.13",
+      "database_user": "kilm_fixture@localhost"
+    }
+  ],
+  "failures": [],
+  "plugin_zip_sha256": "f856c1c046c341838ec3805f7f53ecfb090530ccfaef4e065a22c37087f3b8b9",
+  "authentication": "caching_sha2_password; schema-scoped fixture account over a private Unix socket"
+}

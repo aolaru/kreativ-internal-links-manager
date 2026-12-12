@@ -1,0 +1,97 @@
+PASS No automated WCAG A/AA findings: dashboard at 1280px
+PASS Page reflows without body overflow: dashboard 1280px
+PASS Stored title markup remains inert: dashboard 1280px
+PASS No automated WCAG A/AA findings: orphaned at 1280px
+PASS Page reflows without body overflow: orphaned 1280px
+PASS Stored title markup remains inert: orphaned 1280px
+PASS No automated WCAG A/AA findings: weak at 1280px
+PASS Page reflows without body overflow: weak 1280px
+PASS Stored title markup remains inert: weak 1280px
+PASS No automated WCAG A/AA findings: explorer at 1280px
+PASS Page reflows without body overflow: explorer 1280px
+PASS Stored title markup remains inert: explorer 1280px
+PASS No automated WCAG A/AA findings: suggestions at 1280px
+PASS Page reflows without body overflow: suggestions 1280px
+PASS Stored title markup remains inert: suggestions 1280px
+PASS No automated WCAG A/AA findings: history at 1280px
+PASS Page reflows without body overflow: history 1280px
+PASS Stored title markup remains inert: history 1280px
+PASS No automated WCAG A/AA findings: settings at 1280px
+PASS Page reflows without body overflow: settings 1280px
+PASS Stored title markup remains inert: settings 1280px
+PASS No automated WCAG A/AA findings: dashboard at 390px
+PASS Page reflows without body overflow: dashboard 390px
+PASS Stored title markup remains inert: dashboard 390px
+PASS No automated WCAG A/AA findings: orphaned at 390px
+PASS Page reflows without body overflow: orphaned 390px
+PASS Stored title markup remains inert: orphaned 390px
+PASS No automated WCAG A/AA findings: weak at 390px
+PASS Page reflows without body overflow: weak 390px
+PASS Stored title markup remains inert: weak 390px
+PASS No automated WCAG A/AA findings: explorer at 390px
+PASS Page reflows without body overflow: explorer 390px
+PASS Stored title markup remains inert: explorer 390px
+PASS No automated WCAG A/AA findings: suggestions at 390px
+PASS Page reflows without body overflow: suggestions 390px
+PASS Stored title markup remains inert: suggestions 390px
+PASS No automated WCAG A/AA findings: history at 390px
+PASS Page reflows without body overflow: history 390px
+PASS Stored title markup remains inert: history 390px
+PASS No automated WCAG A/AA findings: settings at 390px
+PASS Page reflows without body overflow: settings 390px
+PASS Stored title markup remains inert: settings 390px
+PASS No automated WCAG A/AA findings: dashboard at 320px
+PASS Page reflows without body overflow: dashboard 320px
+PASS Stored title markup remains inert: dashboard 320px
+PASS No automated WCAG A/AA findings: orphaned at 320px
+PASS Page reflows without body overflow: orphaned 320px
+PASS Stored title markup remains inert: orphaned 320px
+PASS No automated WCAG A/AA findings: weak at 320px
+PASS Page reflows without body overflow: weak 320px
+PASS Stored title markup remains inert: weak 320px
+PASS No automated WCAG A/AA findings: explorer at 320px
+PASS Page reflows without body overflow: explorer 320px
+PASS Stored title markup remains inert: explorer 320px
+PASS No automated WCAG A/AA findings: suggestions at 320px
+PASS Page reflows without body overflow: suggestions 320px
+PASS Stored title markup remains inert: suggestions 320px
+PASS No automated WCAG A/AA findings: history at 320px
+PASS Page reflows without body overflow: history 320px
+PASS Stored title markup remains inert: history 320px
+PASS No automated WCAG A/AA findings: settings at 320px
+PASS Page reflows without body overflow: settings 320px
+PASS Stored title markup remains inert: settings 320px
+PASS Reflected report search markup remains inert
+PASS No automated WCAG A/AA findings: empty report
+PASS Untitled post details have a meaningful heading
+PASS No automated WCAG A/AA findings: untitled post details
+PASS No automated WCAG A/AA findings: incoming link details
+PASS No automated WCAG A/AA findings: outgoing link details
+PASS Keyboard reaches the horizontal report scroller
+PASS Arrow keys scroll the report on narrow screens
+PASS Pagination exposes the current report page
+PASS No automated WCAG A/AA findings: second report page
+PASS Preview opens with focus on Close
+PASS Opening a preview does not request a content write
+PASS No automated WCAG A/AA findings: preview dialog desktop
+PASS Tab stays inside the modal
+PASS Shift+Tab stays inside the modal
+PASS Escape closes the preview and restores its trigger focus
+PASS Failed previews announce a focused, escaped error
+PASS Preview dialog fits a 320px viewport
+PASS No automated WCAG A/AA findings: preview dialog narrow screen
+PASS Successful insertion keeps feedback and an explicit refresh action
+PASS Insertion feedback receives useful focus after the dialog closes
+PASS Keyboard-confirmed undo keeps focus on its result
+PASS No automated WCAG A/AA findings: successful undo feedback
+PASS High-scoring filter exposes the one-click action
+PASS No automated WCAG A/AA findings: one-click suggestions
+PASS One-click insertion announces success with focus
+PASS One-click action is disabled after insertion
+PASS Starting a scan moves focus to its visible Pause control
+PASS Pausing a scan moves focus to Resume
+PASS Scan state is sent to the WordPress screen-reader live region
+PASS Cancelling a scan restores a visible start control
+PASS Background completion preserves the user’s input focus
+PASS No uncaught browser JavaScript errors
+RESULT 30 accessibility audits and 96 browser checks passed

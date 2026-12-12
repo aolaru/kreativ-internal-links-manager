@@ -8,28 +8,29 @@ Stable tag: 1.0.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Audit internal content links, find orphaned posts, and review local link suggestions with safe insertion previews and precise undo.
+Find orphaned content, review relevant internal link suggestions, and add links with confidence.
 
 == Description ==
 
-Kreativ Link Audit and Editorial Suggestions analyzes links in stored published posts, pages, and enabled public post types. No external service, account, tracking, or paid upgrade is required.
+See where your content needs internal links and find relevant posts to connect. Everything runs on your site—no external service, account, or tracking required.
 
-* Resumable batched scans with pause, resume, cancellation, and saved progress.
-* Dashboard, orphaned content, weak links, and a searchable link explorer.
-* Local deterministic suggestions using title, category, tag, and keyword overlap.
-* Contextual previews followed by explicit administrator confirmation.
-* One-click insertion for eligible suggestions scoring at least 90, with undo in History.
-* Filter for high-scoring suggestions with an insertion point.
-* Adds a separate related-link paragraph without changing existing text.
-* Change history with conservative undo.
-* Filtered UTF-8 CSV exports with spreadsheet formula protection.
-* Site-local settings, indexes, and permissions on multisite.
+* Find orphaned content and posts with few internal links.
+* Explore incoming and outgoing links across published content.
+* Review suggestions based on titles, categories, tags, and content.
+* Preview an insertion or add an eligible high-scoring link in one click.
+* Add links as a new related-content paragraph, preserving existing text.
+* Undo eligible changes from History and export reports as CSV.
+* Run resumable scans across posts, pages, and enabled public post types.
 
-No front-end filtering or automatic content changes are performed. Scan results are editorial signals, not search-engine ranking scores.
+Scans never change posts. Suggestions are editorial signals, not search rankings. Analysis covers stored content links; it does not include navigation menus, theme templates, rendered shortcodes, or page-builder metadata. An orphaned post may still be reachable through other routes.
 
-Analysis includes stored anchor elements that resolve to published local posts. Counts exclude self-links, which are reported separately. Menus, theme templates, runtime shortcode output, builder metadata, redirects, external backlinks, and media URLs are outside this analysis. Incoming counts count individual links, not unique referring posts. Orphaned means no incoming content links were detected, not that a page is inaccessible.
+Suggestions use a bounded selection of candidates and may not include every relevant post. See the FAQ for insertion, undo, and scan limitations.
 
-Suggestions use bounded indexed candidate sets rather than comparing every post with every other post. Frequently shared terms consider at most 120 recent indexed posts per term, so suggestions are deliberately not exhaustive. English stop words and a small Romanian list are provided; developers can extend the list with the kreativ_ilm_stop_words filter.
+== Screenshots ==
+
+1. Dashboard showing scan status and internal-link overview.
+2. High-scoring suggestions with preview and one-click actions.
+3. Orphaned content report with filters and suggested links.
 
 == Installation ==
 
