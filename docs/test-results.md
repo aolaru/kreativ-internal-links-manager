@@ -104,3 +104,8 @@ The requested native MySQL/PHP runtime compatibility checks are complete. Use th
 Raw executed output and machine-readable measurements are in [results/](results/). The earlier version 1.0.0 ZIP SHA-256 was `b38ed89cd264bbc384ef0e6f4ce87160bb61ec7237c2d3c826cc5de709f93b91`; the latest package is identified above.
 
 The temporary native MySQL/HTTP processes used for this verification were stopped, and their disposable fixture directories were removed after saving the records. The default linked PHP runtime was not switched.
+## Published 1.0.5 installation and upgrade — 2026-12-12
+
+The WordPress.org download (`29e4da2e869bf32a1e2240de2b45a696b45b54c8474a187ff77403cacbb48388` SHA-256) passed the disposable native MySQL 8.4.13 matrix on PHP 7.4.33 and 8.5.3 with WordPress 6.2 and 7.2. All integration, security, concurrency, transaction, crash-recovery, HTTP, and multisite checks passed. The published package differs from the original reviewed ZIP only in `readme.txt`, updated for the directory listing.
+
+A separate disposable WordPress 7.2/PHP 8.5.3 test installed version 1.0.4, set a non-default batch size, and upgraded to the published 1.0.5 ZIP. The updated plugin remained active and retained that setting. This covers one upgrade path and setting, not every possible site configuration.
